@@ -5,7 +5,7 @@
 
 <H5 align=center>Pruebas de Software</H5>
 
-| [[A]] | [[B]] | [[C]]
+| [[Prueba estática]] | [[Prueba dinámica]] | [[Prueba de integración]] | [[Prueba funcional]] |[[Prueba no funcional]]
 
 <H5 align=center>Release</H5>
 
