@@ -1,0 +1,100 @@
+<H2 align=center>Programa de administración de configuración</H2>
+---
+
+### Líneas base del proyecto y etiquetado
+<p align=justify>Todos los cambios autorizados deben hacerse sobre un estándar oficial en términos de líneas base (baselines) del proyecto. Estas líneas base deben ser creadas periódicamente y gestionadas durante el ciclo de vida, de tal manera, que representen configuraciones estables que se utilizan como “puntos de corte”, en los cuales se “congelan” los artefactos del proyecto en un punto de tiempo determinado.</p>
+ 
+<p align=justify>Durante el ciclo de vida del proyecto, se deben crear líneas base cada vez que se tenga una planificación de liberación de un conjunto de requerimientos. El contenido de esta línea base son todos los artefactos que se hayan creado y modificado a lo largo del proyecto en la versión en la que se encontraban al momento de la creación de la línea base.</p> 
+ 
+El nombramiento de la línea base se debe hacer utilizando el siguiente estándar:
+
+> **PROYE-X.Y.Z**
+ 
+En donde,
+ 
+**PROYE**: Abreviación de máximo cinco (5) caracteres para identificar de manera única el proyecto o la aplicación.
+
+**X.Y.Z**: Identificador número de la versión del producto que representa esta línea base:
+
+**X**: Número de la versión mayor del producto que va a ser liberada externa y oficialmente.
+
+**Y**: Representa la versión consecutiva del producto en el entorno de integración y aseguramiento de calidad. Cada liberación (release) que tenga cualquier cambio debe tener un número consecutivo diferente.
+
+**Z**: Número de la versión del producto cuando se libera de manera no intencionada, es decir, cuando los cambios hacen que se libere una versión correctiva o “fix pack” sobre una versión liberada previamente.
+
+Ejemplo:
+> CLC-1.0.0 “Versión 1.0.0 del proyecto CLC”
+
+El etiquetado seguirá el mismo criterio que la creación de líneas bases, adicionándole la al final la fecha de creación:
+
+> **PROYE-X.Y.Z_DDMMAA**
+
+En donde,
+
+**DDMMAA**: Día, Mes y Año de la creación de la línea base.
+
+Ejemplo:
+> CLC-1.0.0_060316     “Versión 1.0.0 del proyecto CLC – Fecha: 06/03/2016”
+
+--
+
+#### Consideraciones
+El etiquetado deberá ser del tipo Anotado, agregándole un mensaje que identifique la versión y fecha de creación.
+
+Ejemplo:
+>Etiqueta –a CLC-1.0.0_060316 –m “Versión 1.0.0 – Fecha: 06/03/16” 
+
+--
+
+### Herramienta de Control de Versión
+| Campo    |           Valor                                     |
+| -------- | --------------------------------------------------- |
+|Dirección | https://github.com/zimmcl/Grupo-Se_dice_atomico.git |
+
+--
+
+### Gestión de ramas y políticas de fusión
+### Gestión de ramas
+Tipos de ramas que serán utilizados:
+- **Rama de integración**: el master se define como la rama principal de la integración. Se crea de forma predeterminada por Github cuando se inicializa el repositorio.
+- **Ramas de codificación**: son aquellas ramas donde se codifican nuevas características/funcionalidades y se corrigen errores. 
+Aquí el desarrollo de funcionalidades estará comprometido hasta que se fundan a la rama principal master o se integren a la línea base correspondiente según sea el caso.
+La creación de este tipo de rama puede fundarse en 2(dos) casos. Trabajo sobre funcionalidades Oficiales, ya previstas, que serán implementadas en las próximas release; y las No oficiales que pueden llegar integrarse en futuras versiones del software. 
+
+El formato de identificación a utilizar en estas ramas es:  
+> **PROYE-DES<#>-T**
+
+En donde,
+
+**PROYE**: Abreviación de máximo cinco (5) caracteres para identificar de manera única el proyecto o la aplicación.
+
+**DES**: Describe el tipo de desarrollo que se realizará en la rama, pudiendo ser este OF: oficial y NOF: no oficial.
+
+**#**: Número de la rama. Se recomienda respetar el orden creciente.
+
+**T**: Describe el tipo de codificación que se está realizando, pudiendo ser de desarrollo D, ó corrección de errores F.
+
+ Ejemplo:  
+> CLC-OF1-D      Rama 1 para el Desarrollo Oficial del proyecto CLC
+
+> CLC-NOF2-F      Rama 2 para la corrección de errores en segmento de código no oficial del proyecto CLC
+
+- **Rama Release (Léase Líneas Base)**: este tipo de ramas se crean para declarar las versiones liberadas de código y que se bifurcan de la rama principal master y de ramas de desarrollo cuando el código presenta estabilidad. El nombre de la rama de salida será PROYE-<versión>, por ejemplo: la CLC-1.0.0, CLC-2.1.0, etc. En correspondencia con la rama, el etiquetado a la release lanzada se le agregara al final la fecha de publicación, quedando como sigue CLC-1.0.0_040416 y CLC-2.1.0_070416 respectivamente.
+Si se realizan cambios menores en el código, la liberación de la nueva versión se realizará sobre la misma rama, por ejemplo: Release CLC-2.1.0_070616 se liberó en la rama CLC-2.1.0, entonces una versión 2.1.1 qué es la continuación de 2.1.0 con correcciones menores está comprometido en la misma rama  CLC-2.1.0.
+
+--
+
+### Gestión de la fusión
+Antes de realizar una fusión desde la rama de desarrollo al master, se debe garantizar la integridad y estabilidad del código. Lo mismo debe de hacerse cuando ramificándose de una línea base a los fines de corregir un error, debe retornarse a ella con el error ya corregido.
+Se debe agregar un mensaje a cada fusión, especificando las ramas intervinientes, la fecha y su motivo.
+
+Ejemplo:
+> De la rama CLC-1.1.0 se ramifica a los fines de corregir un error a la rama CLC-1.1.1. Corregido el error y garantizando > integridad y estabilidad se pasa a la fusión entre la rama CLC-1.1.0 y la rama CLC-1.1.1 de la siguiente manera:
+> Desde CLC-1.1.0  merge --no-ff CLC-1.1.1 –m “CLC-1.1.0CLC-1.1.0 – Motivo: Corrección de error – Fecha: 06/04/2016”
+
+--
+
+### Mapa
+![Mapa de Ramas y Fusiones](http://s14.postimg.org/5qdazvvwh/Mapa_Ramas.png)
+
+---
