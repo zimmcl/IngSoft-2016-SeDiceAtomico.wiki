@@ -69,10 +69,10 @@ Ateniéndose a las condiciones fijadas, se propone:
 
 | <H5 align=center>NOMBRE</H5> | <H5 align=center>USO</H5> |
 |:------ |:---|
-| Microsoft Word / PDF  | Informes de estado del proyecto. Gestión y control de versiones de documentos. |
-|Harropad | {texto} |
-|Github | {texto} |
-|Modelio | {texto} |
-|Gradle/Travis | {texto} |
+|[Microsoft Word]() / [PDF]()  | Informes de estado del proyecto. Gestión y control de versiones de documentos. |
+|[Harropad]() | {texto} |
+|[Github](https://github.com/) | {texto} |
+|[Modelio]() | {texto} |
+|[Gradle/Travis]() | {texto} |
 
 ---
