@@ -11,7 +11,7 @@ Las actividades, procesos, procedimientos y políticas del presente documento de
 
 ---
 <H3 align=left>Roles y Responsabilidades</H3>
-
+--
 
 <H5 align=center>GPCM</H5>
 
@@ -29,6 +29,8 @@ Las actividades, procesos, procedimientos y políticas del presente documento de
 - Se encarga de supervisar que el equipo de desarrollo utilice el repositorio durante el ciclo de vida del proyecto.
 - Su tarea se extiende a definir los componentes de desarrollo, el control de accesos, las políticas generales, y la consecución de hitos.
 
+--
+
 <H5 align=center>TPCM</H5>
 
 - Ayudar en la creación de etiquetas y ramas.
@@ -38,6 +40,8 @@ Las actividades, procesos, procedimientos y políticas del presente documento de
 - Implementar las políticas definidas para el proyecto.
 - Garantizar la integridad del producto y la trazabilidad de los elementos de configuración de propiedad del equipo.
 - Participar en las auditorías.
+
+--
 
 <H5 align=center>DEV</H5>
 
