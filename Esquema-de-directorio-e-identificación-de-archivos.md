@@ -5,7 +5,8 @@
 ### Esquema de directorios
 <p align=justify>La estructura de carpetas definida para la aplicación CALCULADORA POR LÍNEA DE COMANDO es la siguiente:</p>
 
-<p align=center><src:http://s30.postimg.org/y0l25xdml/image.png</p>
+<p align="center">
+<img src="http://s30.postimg.org/y0l25xdml/image.png" width="150" height="200"</p>
 
 **Java**: Archivos en bytecode de la aplicación.
 
@@ -15,7 +16,7 @@
 
 **Test**: Se contiene una estructura definida para la ejecución de pruebas automáticas.
 
----
+--
 
 ### Normas de etiquetado y nombramiento de archivos
 La nomenclatura para los artefactos del proyecto, ya sean estos documentos, planes, modelos, etc., seguirá el siguiente patrón, con excepción de aquellos artefactos ya construidos o que no puedan ser renombrados:
