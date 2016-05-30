@@ -51,9 +51,10 @@ Ejemplo:
 | -------- | --------------------------------------------------- |
 |Dirección | https://github.com/zimmcl/Grupo-Se_dice_atomico.git |
 
---
+---
 
 ### Gestión de ramas y políticas de fusión
+--
 ### Gestión de ramas
 Tipos de ramas que serán utilizados:
 - **Rama de integración**: el master se define como la rama principal de la integración. Se crea de forma predeterminada por Github cuando se inicializa el repositorio.
