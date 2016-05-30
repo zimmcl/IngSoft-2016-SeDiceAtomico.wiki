@@ -12,9 +12,11 @@
 
 **Pruebas de Software**
 
-* [[A]]
-* [[B]]
-* [[C]]
+* [[Prueba estática]]
+* [[Prueba dinámica ]]
+* [[Prueba de integración]]
+* [[Prueba funcional]]
+* [[Prueba no funcional]]
 
 **Release**
 
