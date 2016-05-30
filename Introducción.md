@@ -4,7 +4,7 @@
 <H3 align=center>PROYECTO: SIMULADOR DE CINTA DE CORRER</H3>
 
 <p align="center">
-<img scr="http://todofitness.blogs.elle.es/files/2015/07/corriedo-en-cinta.jpg"</p>
+<img src="http://todofitness.blogs.elle.es/files/2015/07/corriedo-en-cinta.jpg"</p>
 
 ***  
 <H4 align=left>Historial de revisiones</H4>
