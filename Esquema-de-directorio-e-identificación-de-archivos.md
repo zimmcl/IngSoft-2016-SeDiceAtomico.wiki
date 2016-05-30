@@ -1,0 +1,49 @@
+
+<H2 align=center>Esquema de directorio e identificación de archivos<H2>
+>{Falta texto}
+
+### Esquema de directorios
+<p align=justify>La estructura de carpetas definida para la aplicación CALCULADORA POR LÍNEA DE COMANDO es la siguiente:</p>
+
+<p align=center><src:http://s30.postimg.org/y0l25xdml/image.png</p>
+
+**Java**: Archivos en bytecode de la aplicación.
+
+**Data**: Dedicada al almacenamiento y lectura de archivos a ser usados en la aplicación como por ejemplo archivos de parámetros o de almacenamiento temporal.
+ 
+**Docs**: Documentación requerida para el desarrollo de la aplicación como diagrama de clases, descripción de requerimientos funcionales, descripción de la aplicación entre otros que sean útiles para el desarrollo de la aplicación, no es permitido definir el nombre del archivo relacionado con fechas.
+
+**Test**: Se contiene una estructura definida para la ejecución de pruebas automáticas.
+
+---
+
+### Normas de etiquetado y nombramiento de archivos
+La nomenclatura para los artefactos del proyecto, ya sean estos documentos, planes, modelos, etc., seguirá el siguiente patrón, con excepción de aquellos artefactos ya construidos o que no puedan ser renombrados:
+        	
+> **CLC.DIS.T.NombreArtefacto**
+ 
+En donde,
+**CLC**: Sigla para identificar de manera única al proyecto CALCULADORA POR LINEA DE COMANDO.
+ 
+**DIS**: Sigla de máximo tres (3) caracteres para identificar la disciplina a la que pertenece el elemento que está siendo nombrado en la metodología, puede ser una de las siguientes:
+
+- UML – Modelado del Diagramas
+- REQ – Requerimientos
+- IMP – Implementación
+- AYD – Análisis y Diseño
+- PRU – Pruebas
+- CM – Administración de Cambios y Configuraciones
+- SRC – Código fuente 
+ 
+**T**: Carácter que identifica el tipo de elemento, puede ser uno de los siguientes:
+- D: Documento
+- P: Plan
+- M: Modelo
+- H: Archivo especial de herramienta.
+ 
+**NombreArtefacto**: Nombre descriptivo del artefacto, no debe contener espacios y cada palabra debe empezar con su primera letra en mayúscula, debe incluir su extensión.
+ 
+Ejemplos:
+> CLC.REQ.D.DocumentoVisión.docx (Documento de Visión del proyecto CLC)
+
+> CLC.UML.H.ClaseA.uml (Archivo de Diagrama de ClaseA del proyecto CLC)
