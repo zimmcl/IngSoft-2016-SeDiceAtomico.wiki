@@ -1,47 +1,25 @@
-**Intro**
-* [[Why Guard?]]
-* [[Guard Plugins]]
-* [[Guard alternatives]]
+**Plan CM**
+* [[Introducción]]
+* [[Gestión del CM]]
+* [[Gestión de Configuración y Control del cambio]]
+* [[Esquema de directorio e identificación de archivos]]
+* [[Programa de administración de configuraciones]]
+* [[Gestión de la construcción del software]]
+* [[Gestión de seguimiento de defectos]]
+* [[Liberación de código]]
+* [[Política de respaldo de información]]
+* [[Anexo]]
 
-**Installation**
+**Pruebas de Software**
 
-* [[System Notifications]]
-* [[Terminal Colors on Windows]]
-* [[Add Readline support to Ruby on Mac OS X]]
-* [[Which Growl library should I use]]
-* [[Efficient Filesystem Handling]]
+* [[A]]
+* [[B]]
+* [[C]]
 
-**Getting Started**
+**Release**
 
-* [[List of Guard Commands]]
-* [[Command Line Options for Guard]]
-* [[List of available Guards]]
-* [[Guardfile examples]]
+* [[Versión 1.0.0]]
+* [[Versión 1.2.0]]
+* [[Versión 1.3.0]]
+* [[Versión 1.3.4]]
 * [Run Guard within RubyMine](http://stackoverflow.com/questions/11996124/is-it-impossible-to-use-guard-with-rubymine/12000765#12000765)
-* [[Guardfile-DSL / Configuring-Guard|Guardfile-DSL---Configuring-Guard]]
-* [[Configuration Files]]
-* [[Interacting with Guard]]
-* [[Guard Signals|Interacting with Guard#guard-signals]]
-
-**Troubleshooting**
-
-* [[Understanding Guard]]
-
-**Advanced use of Guard**
-
-* [[Shared configurations]]
-* [[Hooks and callbacks]]
-* [[Correctly using the --watchdir option]]
-
-**Cookbooks**
-
-* [[Use Guard programmatically cookbook]]
-* [[Custom pry command cookbook]]
-
-**Development**
-
-* [[Create a Guard]]
-* [[Programmatic use of Guard]]
-* [[Upgrading to Guard 2.0]]
-* [[Upgrade guide for existing guards to Guard v1.1]]
-* [[Analysis of inotify events for d
