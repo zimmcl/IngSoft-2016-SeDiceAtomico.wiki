@@ -17,7 +17,7 @@
 **Test**: Se contiene una estructura definida para la ejecución de pruebas automáticas.
 
 --
-{#NormaEtiquetado}
+<a name=”NormaEtiquetado”></a>
 ### Normas de etiquetado y nombramiento de archivos
 La nomenclatura para los artefactos del proyecto, ya sean estos documentos, planes, modelos, etc., seguirá el siguiente patrón, con excepción de aquellos artefactos ya construidos o que no puedan ser renombrados:
         	
