@@ -12,10 +12,10 @@
 
 **Pruebas de Software**
 
-* [[Prueba estática]]
-* [[Prueba dinámica ]]
-* [[Prueba de integración]]
-* [[Prueba funcional]]
+* [[Prueba de unidad]]
+* [[Prueba de componentes]]
+* [[Prueba de sistema]]
+* [[Prueba de escenario]]
 * [[Prueba no funcional]]
 
 **Release**
@@ -24,4 +24,7 @@
 * [[Versión 1.2.0]]
 * [[Versión 1.3.0]]
 * [[Versión 1.3.4]]
-* [Run Guard within RubyMine](http://stackoverflow.com/questions/11996124/is-it-impossible-to-use-guard-with-rubymine/12000765#12000765)
+
+**Acceso rápido**
+
+* [[Comandos Github]]
