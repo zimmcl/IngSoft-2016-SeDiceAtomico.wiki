@@ -94,6 +94,7 @@ En donde,
 |VIS|Vista del sistema|
 |CON|Controlador del sistema|
 |TEST|Pruebas de sistema|
+|FIX|Solución de errores|
 
 **X.Y**: Identificador número de la versión del artefacto
 
@@ -102,11 +103,12 @@ En donde,
 
 > CLC-NOF1-AG-VIS-1.0      Rama 1 para el desarrollo de una nueva vista no oficial del proyecto SCC, llevada a cabo por AG.
 
-**Nota:** La sobrecarga en la nomenclatura tiene como fin facilitar la identificación de los artefactos que serán incluidos en las líneas base y mantener la integridad de los desarrollos de cada miembro del equipo.
-No obstante se permite el intercambio de información entre ramas **bajo la responsabilidad de los miembros involucrados**.
+|**Aclaración:**|
+|:--|
+|La sobrecarga en la nomenclatura tiene como fin facilitar la identificación de los artefactos que serán incluidos en las líneas base y mantener la integridad de los desarrollos de cada miembro del equipo. No obstante se permite el intercambio de información entre ramas **bajo la responsabilidad de los miembros involucrados**.|
 
-- **Rama Release (Léase Líneas Base)**: este tipo de ramas se crean para declarar las versiones liberadas de código y que se bifurcan de la rama principal master y de ramas de desarrollo cuando el código presenta estabilidad. El nombre de la rama de salida será PROYE-<versión>, por ejemplo: la CLC-1.0.0, CLC-2.1.0, etc. En correspondencia con la rama, el etiquetado a la release lanzada se le agregara al final la fecha de publicación, quedando como sigue CLC-1.0.0_040416 y CLC-2.1.0_070416 respectivamente.
-Si se realizan cambios menores en el código, la liberación de la nueva versión se realizará sobre la misma rama, por ejemplo: Release CLC-2.1.0_070616 se liberó en la rama CLC-2.1.0, entonces una versión 2.1.1 qué es la continuación de 2.1.0 con correcciones menores está comprometido en la misma rama  CLC-2.1.0.
+- **Rama Release (Léase Líneas Base)**: este tipo de ramas se crean para declarar las versiones liberadas de código y que se bifurcan de la línea base correspondiente cuando el código presenta estabilidad. El nombre de la rama de salida será PROYE-<versión>, por ejemplo: la SCC-1.0.0, SCC-2.1.0, etc. En correspondencia con la rama, el etiquetado a la release lanzada se le agregara al final la fecha de publicación, quedando como sigue SCC-1.0.0_040416 y SCC-2.1.0_070416 respectivamente.
+Si se realizan cambios menores en el código, la liberación de la nueva versión se realizará sobre la línea base precedente, por ejemplo: Release SCC-2.1.0_070616 se liberó en la rama SCC-2.1.0, entonces una versión 2.1.1 qué es la continuación de 2.1.0 con correcciones menores está comprometido en la misma rama  SCC-2.1.0.
 
 --
 
@@ -115,8 +117,8 @@ Antes de realizar una fusión desde la rama de desarrollo al master, se debe gar
 Se debe agregar un mensaje a cada fusión, especificando las ramas intervinientes, la fecha y su motivo.
 
 Ejemplo:
-> De la rama CLC-1.1.0 se ramifica a los fines de corregir un error a la rama CLC-1.1.1. Corregido el error y garantizando > integridad y estabilidad se pasa a la fusión entre la rama CLC-1.1.0 y la rama CLC-1.1.1 de la siguiente manera:
-> Desde CLC-1.1.0  merge --no-ff CLC-1.1.1 –m “CLC-1.1.0CLC-1.1.0 – Motivo: Corrección de error – Fecha: 06/04/2016”
+> De la rama SCC-1.1.0 se ramifica a los fines de corregir un error a la rama SCC-OF1-EZ-FIX-1.0. Corregido el error y garantizando la integridad y estabilidad se pasa a la fusión entre la rama SCC-1.1.0 y la rama SCC-OF1-EZ-FIX-1.0 de la siguiente manera:
+> Desde SCC-1.1.0 -> merge --no-ff SCC-OF1-EZ-FIX-1.0 –m “SCC-OF1-EZ-FIX-1.0 -> SCC-1.1.0 – Motivo: <Descripción asociada en el gestor de cambio> – Fecha: 06/04/2016”
 
 --
 
