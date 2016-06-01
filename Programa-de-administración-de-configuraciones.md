@@ -60,10 +60,10 @@ Tipos de ramas que serán utilizados:
 - **Rama de integración**: el master se define como la rama principal de la integración. Se crea de forma predeterminada por Github cuando se inicializa el repositorio.
 - **Ramas de codificación**: son aquellas ramas donde se codifican nuevas características/funcionalidades y se corrigen errores. 
 Aquí el desarrollo de funcionalidades estará comprometido hasta que se fundan a la rama principal master o se integren a la línea base correspondiente según sea el caso.
-La creación de este tipo de rama puede fundarse en 2(dos) casos. Trabajo sobre funcionalidades Oficiales, ya previstas, que serán implementadas en las próximas release; y las No oficiales que pueden llegar integrarse en futuras versiones del software. 
+La creación de este tipo de rama puede fundarse en 2(dos) casos. Trabajo sobre funcionalidades Oficiales, ya previstas, que serán implementadas en las próximas release; y las No oficiales que pueden llegar a integrarse en futuras versiones del software. 
 
 El formato de identificación a utilizar en estas ramas es:  
-> **PROYE-DES<#>-T**
+> **PROYE-DES<#>**
 
 En donde,
 
@@ -73,7 +73,29 @@ En donde,
 
 **#**: Número de la rama. Se recomienda respetar el orden creciente.
 
-**T**: Describe el tipo de codificación que se está realizando, pudiendo ser de desarrollo D, ó corrección de errores F.
+Consecutivamente cada rama de desarrollo incluirá tantas ramas como miembros del equipo de desarrollo se encuentren involucrados. La identificación será la siguiente:
+>**PROYE-DES<#>-INI**
+
+En donde,
+
+**INI**: Inicial del nombre y apellido.
+
+A la hora de clarificar sobre que artefacto trabajará cada miembro del equipo de desarrollo se añadirá a la nomenclatura de ramificación la extensión TIPO y la versión asociada, quedando:
+>**PROYE-DES<#>-INI-TIPO-X.Y**
+
+En donde,
+
+**TIPO**: Artefacto sobre el cual se trabajará
+
+|Tipo|Descripcion|
+|:--|:--|
+|CONF|Archivos de configuración|
+|MOD|Modelo del sistema|
+|VIS|Vista del sistema|
+|CON|Controlador del sistema|
+|TEST|Pruebas de sistema|
+
+**X.Y**: Identificador número de la versión del artefacto
 
  Ejemplo:  
 > CLC-OF1-D      Rama 1 para el Desarrollo Oficial del proyecto CLC
