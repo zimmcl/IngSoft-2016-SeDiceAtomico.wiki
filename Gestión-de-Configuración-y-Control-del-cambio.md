@@ -61,7 +61,7 @@ Analizar los riesgos a los cuales se expone el proyecto de acuerdo al nivel de r
 | Cambios en la Arquitectura    | SCC.AYD.D.CambiosArquitectura   |
 | Cambios en las Herramientas   | SCC.CM.D.CambiosHerramientas    |
 | Cambios en la Documentación   | SCC.CM.D.CambiosDocumentación   |
-[Ver Norma de etiquetado](#NormaEtiquetado)
+[Ver Norma de etiquetado](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Esquema-de-directorio-e-identificaci%C3%B3n-de-archivos)
 
 El control de cambios se lleva a cabo de la siguiente manera:
 
