@@ -117,8 +117,8 @@ Antes de realizar una fusión desde la rama de desarrollo al master, se debe gar
 Se debe agregar un mensaje a cada fusión, especificando las ramas intervinientes, la fecha y su motivo.
 
 Ejemplo:
-> De la rama SCC-1.1.0 se ramifica a los fines de corregir un error a la rama SCC-OF1-EZ-FIX-1.0. Corregido el error y garantizando la integridad y estabilidad se pasa a la fusión entre la rama SCC-1.1.0 y la rama SCC-OF1-EZ-FIX-1.0 de la siguiente manera:
-> Desde SCC-1.1.0 -> merge --no-ff SCC-OF1-EZ-FIX-1.0 –m “SCC-OF1-EZ-FIX-1.0 -> SCC-1.1.0 – Motivo: <Descripción asociada en el gestor de cambio> – Fecha: 06/04/2016”
+> De la rama SCC-1.1.0 se ramifica a los fines de corregir un error a la rama SCC-OF1-EZ-FIX. Corregido el error y garantizando la integridad y estabilidad se pasa a la fusión entre la rama SCC-1.1.0 y la rama SCC-OF1-EZ-FIX de la siguiente manera:
+> Desde SCC-1.1.0 -> merge --no-ff SCC-OF1-EZ-FIX –m “SCC-OF1-EZ-FIX -> SCC-1.1.0 – Motivo: <Descripción asociada en el gestor de cambio> – Fecha: 06/04/2016”
 
 --
 
