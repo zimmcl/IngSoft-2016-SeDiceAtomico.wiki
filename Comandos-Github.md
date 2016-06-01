@@ -21,8 +21,8 @@
 - git checkout -- <file> # Descartar cambios en el directorio de trabajo.
 
 --
-
-####AÑADIR ARCHIVOS <a name="1"></a>
+<a name="1"></a>
+####AÑADIR ARCHIVOS 
 - git add -i # interactive staggin
 - git add -p # crea patch
 
