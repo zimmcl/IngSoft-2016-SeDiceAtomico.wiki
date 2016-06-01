@@ -61,6 +61,7 @@ Analizar los riesgos a los cuales se expone el proyecto de acuerdo al nivel de r
 | Cambios en la Arquitectura    | SCC.AYD.D.CambiosArquitectura   |
 | Cambios en las Herramientas   | SCC.CM.D.CambiosHerramientas    |
 | Cambios en la Documentación   | SCC.CM.D.CambiosDocumentación   |
+[Ver Nombramiento de archivos](#Nombramiento)
 
 El control de cambios se lleva a cabo de la siguiente manera:
 
