@@ -98,9 +98,12 @@ En donde,
 **X.Y**: Identificador número de la versión del artefacto
 
  Ejemplo:  
-> CLC-OF1-D      Rama 1 para el Desarrollo Oficial del proyecto CLC
+> SCC-OF1-EZ-CONF-1.0      Rama 1 para el Desarrollo Oficial de Archivos de configuración del proyecto SCC, llevada a cabo por EZ.
 
-> CLC-NOF2-F      Rama 2 para la corrección de errores en segmento de código no oficial del proyecto CLC
+> CLC-NOF1-AG-VIS-1.0      Rama 1 para el desarrollo de una nueva vista no oficial del proyecto SCC, llevada a cabo por AG.
+
+**Nota:** La sobrecarga en la nomenclatura tiene como fin facilitar la identificación de los artefactos que serán incluidos en las líneas base y mantener la integridad de los desarrollos de cada miembro del equipo.
+No obstante se permite el intercambio de información entre ramas **bajo la responsabilidad de los miembros involucrados**.
 
 - **Rama Release (Léase Líneas Base)**: este tipo de ramas se crean para declarar las versiones liberadas de código y que se bifurcan de la rama principal master y de ramas de desarrollo cuando el código presenta estabilidad. El nombre de la rama de salida será PROYE-<versión>, por ejemplo: la CLC-1.0.0, CLC-2.1.0, etc. En correspondencia con la rama, el etiquetado a la release lanzada se le agregara al final la fecha de publicación, quedando como sigue CLC-1.0.0_040416 y CLC-2.1.0_070416 respectivamente.
 Si se realizan cambios menores en el código, la liberación de la nueva versión se realizará sobre la misma rama, por ejemplo: Release CLC-2.1.0_070616 se liberó en la rama CLC-2.1.0, entonces una versión 2.1.1 qué es la continuación de 2.1.0 con correcciones menores está comprometido en la misma rama  CLC-2.1.0.
