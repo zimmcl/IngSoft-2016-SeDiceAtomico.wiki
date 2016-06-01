@@ -16,14 +16,14 @@ En donde,
 
 **X.Y.Z**: Identificador número de la versión del producto que representa esta línea base:
 
-**X**: Número de la versión mayor del producto que va a ser liberada externa y oficialmente.
+**X**: Número de la versión mayor del producto que se ha revisado formalmente y que de ahí en adelante sirve como base para un desarrollo posterior.
 
-**Y**: Representa la versión consecutiva del producto en el entorno de integración y aseguramiento de calidad. Cada liberación (release) que tenga cualquier cambio debe tener un número consecutivo diferente.
+**Y**: Representa la versión consecutiva del producto en el entorno de integración y aseguramiento de calidad. Cada línea base a la que se le aplique cualquier cambio debe tener un número consecutivo diferente.
 
 **Z**: Número de la versión del producto cuando se libera de manera no intencionada, es decir, cuando los cambios hacen que se libere una versión correctiva o “fix pack” sobre una versión liberada previamente.
 
 Ejemplo:
-> CLC-1.0.0 “Versión 1.0.0 del proyecto CLC”
+> SCC-1.0.0 “Versión 1.0.0 del proyecto SCC”
 
 El etiquetado seguirá el mismo criterio que la creación de líneas bases, adicionándole la al final la fecha de creación:
 
@@ -34,7 +34,7 @@ En donde,
 **DDMMAA**: Día, Mes y Año de la creación de la línea base.
 
 Ejemplo:
-> CLC-1.0.0_060316     “Versión 1.0.0 del proyecto CLC – Fecha: 06/03/2016”
+> SCC-1.0.0_060316     “Versión 1.0.0 del proyecto SCC – Fecha: 06/03/2016”
 
 --
 
@@ -42,7 +42,7 @@ Ejemplo:
 El etiquetado deberá ser del tipo Anotado, agregándole un mensaje que identifique la versión y fecha de creación.
 
 Ejemplo:
->Etiqueta –a CLC-1.0.0_060316 –m “Versión 1.0.0 – Fecha: 06/03/16” 
+>Etiqueta –a SCC-1.0.0_060316 –m “Versión 1.0.0 – Fecha: 06/03/16” 
 
 --
 
