@@ -1,10 +1,19 @@
-#### **Proyecto**: Calculadora por línea de comando                    
+|Contenido|
+|:--|
+|Formularios|
 
-**Nombre:** Zimmel, Ezequiel
-**Severidad: Mayor**
-**Fecha**: 10/04/2016
-
+###Formularios
 ---
+####Solicitud de cambio
+> 
+>#####Proyecto: Simulador cinta de correr                   
+
+>**Nombre:** Zimmel, Ezequiel <p align=right>**Severidad: Mayor**
+
+>**Fecha**: 10/04/2016
+
+
+--
 
 #### Descripción detallada del fallo:
 En la operación de división cuando se ingresan 2 números negativos el resultado da negativo. Cuando el segundo operando es negativo, la operación suele dar valores de salida erróneos.
