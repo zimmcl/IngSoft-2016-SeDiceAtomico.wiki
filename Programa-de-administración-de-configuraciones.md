@@ -101,7 +101,7 @@ En donde,
  Ejemplo:  
 > SCC-OF1-EZ-CONF-1.0      Rama 1 para el Desarrollo Oficial de Archivos de configuración del proyecto SCC, llevada a cabo por EZ.
 
-> CLC-NOF1-AG-VIS-1.0      Rama 1 para el desarrollo de una nueva vista no oficial del proyecto SCC, llevada a cabo por AG.
+> SCC-NOF1-AG-VIS-1.0      Rama 1 para el desarrollo de una nueva vista no oficial del proyecto SCC, llevada a cabo por AG.
 
 |**Aclaración:**|
 |:--|
