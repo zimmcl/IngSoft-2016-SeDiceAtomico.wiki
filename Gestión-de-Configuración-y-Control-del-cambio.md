@@ -56,11 +56,11 @@ Analizar los riesgos a los cuales se expone el proyecto de acuerdo al nivel de r
 
 |          Cambio               | Formato                         |
 | ----------------------------- | ------------------------------- |
-| Cambios en los Requerimientos | CLC.REQ.D.CambiosRequerimientos |
-| Cambios en el Diseño          |  CLC.AYD.D.CambiosDiseño        |
-| Cambios en la Arquitectura    | CLC.AYD.D.CambiosArquitectura   |
-| Cambios en las Herramientas   | CLC.CM.D.CambiosHerramientas    |
-| Cambios en la Documentación   | CLC.CM.D.CambiosDocumentación   |
+| Cambios en los Requerimientos | SCC.REQ.D.CambiosRequerimientos |
+| Cambios en el Diseño          | SCC.AYD.D.CambiosDiseño         |
+| Cambios en la Arquitectura    | SCC.AYD.D.CambiosArquitectura   |
+| Cambios en las Herramientas   | SCC.CM.D.CambiosHerramientas    |
+| Cambios en la Documentación   | SCC.CM.D.CambiosDocumentación   |
 
 El control de cambios se lleva a cabo de la siguiente manera:
 
