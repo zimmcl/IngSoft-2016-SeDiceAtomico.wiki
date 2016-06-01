@@ -5,8 +5,12 @@
 
 <H5 align=center>Pruebas de Software</H5>
 
-| [[Prueba estática]] | [[Prueba dinámica]] | [[Prueba de integración]] | [[Prueba funcional]] |[[Prueba no funcional]]
+| [[Prueba de unidad]] | [[Prueba de componentes]] | [[Prueba de sistema]] | [[Prueba de escenario]] |[[Prueba no funcional]]
 
 <H5 align=center>Release</H5>
 
-| [[Versión 1.0.0]] | [[Versión 1.2.0]] | [[Versión 1.3.0]] | [[Versión 1.3.4]] | [Run Guard within RubyMine](http://stackoverflow.com/questions/11996124/is-it-impossible-to-use-guard-with-rubymine/12000765#12000765)
+| [[Versión 1.0.0]] | [[Versión 1.2.0]] | [[Versión 1.3.0]] | [[Versión 1.3.4]] |
+
+<H5 align=center>Acceso rápido</H5>
+
+| [[Comandos Github]] |
