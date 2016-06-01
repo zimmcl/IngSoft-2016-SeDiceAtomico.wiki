@@ -1,5 +1,14 @@
-## IngSoft-2016-SeDiceAtomico
+
 ###Comandos para Github
+
+| **Contenido** |
+| :--- |
+|1. [Añadir archivos](#1)
+2. Remoto|
+3. Tagging| 
+
+
+
 - git help <command>
 - git clone <uri> namedir # clona usando como nombre de directorio namedir.
 - git add <dir> # añade recursivamente todos los archivos del dir.
@@ -13,7 +22,7 @@
 
 --
 
-####AÑADIR ARCHIVOS
+####AÑADIR ARCHIVOS <a name="1"></a>
 - git add -i # interactive staggin
 - git add -p # crea patch
 
