@@ -21,10 +21,10 @@
 ### Normas de etiquetado y nombramiento de archivos
 La nomenclatura para los artefactos del proyecto, ya sean estos documentos, planes, modelos, etc., seguirá el siguiente patrón, con excepción de aquellos artefactos ya construidos o que no puedan ser renombrados:
         	
-> **CLC.DIS.T.NombreArtefacto**
+> **SCC.DIS.T.NombreArtefacto**
  
 En donde,
-**CLC**: Sigla para identificar de manera única al proyecto CALCULADORA POR LINEA DE COMANDO.
+**SCC**: Sigla para identificar de manera única al proyecto SIMULADOR CINTA DE CORRER.
  
 **DIS**: Sigla de máximo tres (3) caracteres para identificar la disciplina a la que pertenece el elemento que está siendo nombrado en la metodología, puede ser una de las siguientes:
 
@@ -41,12 +41,13 @@ En donde,
 - P: Plan
 - M: Modelo
 - H: Archivo especial de herramienta.
+- S: Segmento de código fuente.
  
 **NombreArtefacto**: Nombre descriptivo del artefacto, no debe contener espacios y cada palabra debe empezar con su primera letra en mayúscula, debe incluir su extensión.
  
 Ejemplos:
-> CLC.REQ.D.DocumentoVisión.docx (Documento de Visión del proyecto CLC)
+> SCC.REQ.D.DocumentoVisión.docx (Documento de Visión del proyecto SCC)
 
-> CLC.UML.H.ClaseA.uml (Archivo de Diagrama de ClaseA del proyecto CLC)
+> SCC.UML.H.ClaseA.uml (Archivo de Diagrama de ClaseA del proyecto SCC)
 
 ---
