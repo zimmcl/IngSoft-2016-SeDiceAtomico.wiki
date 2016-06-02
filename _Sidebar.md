@@ -9,6 +9,7 @@
 * [[Liberación de código]]
 * [[Política de respaldo de información]]
 * [[Anexo]]
+ * [[Formularios]]
 
 **Pruebas de Software**
 
