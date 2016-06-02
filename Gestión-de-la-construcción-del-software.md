@@ -1,4 +1,5 @@
-### Gestión de la Construcción del Software
+<H2 align=center>Gestión de la Construcción del Software</H2>
+---
 **Integración continua**: se ejecutará en aquellas ramas que exigen que el código no se corrompa durante el desarrollo. Son útiles para detectar lo antes posibles cualquier defecto en el código. 
 Están configurados para que se ejecuten de forma automática en cada actualización de rama en el repositorio. Realizan  ejecución de pruebas unitarias y de sistema generando informes que contienen los resultados.
  	 
