@@ -23,9 +23,10 @@
 **Release**
 
 * [[Versión 1.0.0]]
+* [[Versión 1.1.0]]
 * [[Versión 1.2.0]]
 * [[Versión 1.3.0]]
-* [[Versión 1.3.4]]
+* [[Versión 1.4.0]]
 
 **Acceso rápido**
 
