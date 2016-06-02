@@ -22,6 +22,7 @@
 * [[Prueba de sistema]]
 * [[Prueba de escenario]]
 * [[Prueba no funcional]]
+* [[Reportes del sistema]]
 
 **Release**
 
