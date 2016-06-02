@@ -40,7 +40,7 @@
 
 --
 
-<H4 align=left>Formulario de cambio</H4>
+<H4 align=left>Formulario de notificación de error</H4>
 > 
 >#####Proyecto: Simulador cinta de correr                   
 
