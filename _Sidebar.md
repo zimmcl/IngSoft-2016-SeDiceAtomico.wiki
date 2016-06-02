@@ -11,6 +11,7 @@
 * [[Anexo]]
  * [[Formularios]]
  * [[Documentación]]
+ * [[Diagramas]]
 
 **Pruebas de Software**
 
