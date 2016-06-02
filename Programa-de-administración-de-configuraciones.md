@@ -1,5 +1,4 @@
 <H2 align=center>Programa de administración de configuración</H2>
----
 
 ### Líneas base del proyecto y etiquetado
 <p align=justify>Todos los cambios autorizados deben hacerse sobre un estándar oficial en términos de líneas base (baselines) del proyecto. Estas líneas base deben ser creadas periódicamente y gestionadas durante el ciclo de vida, de tal manera, que representen configuraciones estables que se utilizan como “puntos de corte”, en los cuales se “congelan” los artefactos del proyecto en un punto de tiempo determinado.</p>
@@ -38,7 +37,7 @@ Ejemplo:
 
 --
 
-#### Consideraciones
+####Consideraciones
 El etiquetado deberá ser del tipo Anotado, agregándole un mensaje que identifique la versión y fecha de creación.
 
 Ejemplo:
@@ -46,14 +45,13 @@ Ejemplo:
 
 --
 
-### Herramienta de Control de Versión
+####Herramienta de Control de Versión
 | Campo    |           Valor                                     |
 | -------- | --------------------------------------------------- |
 |Dirección | https://github.com/zimmcl/Grupo-Se_dice_atomico.git |
 
 ---
-
-### Gestión de ramas y políticas de fusión
+###Gestión de ramas y políticas de fusión
 --
 ### Gestión de ramas
 Tipos de ramas que serán utilizados:
