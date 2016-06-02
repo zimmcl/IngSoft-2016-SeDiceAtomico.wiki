@@ -1,7 +1,8 @@
 |Contenido|
 |:--|
-|Formularios|
+|[Formularios](#Form)|
 
+<a name="Form"></a>
 ###Formularios
 ---
 
@@ -9,31 +10,32 @@
 > 
 >#####Proyecto: Simulador cinta de correr                   
 
->**Nombre:** Zimmel, Ezequiel
+>**Solicitante del cambio:** Zimmel, Ezequiel
  
->**Severidad: Mayor**
+>**Líder del proyecto:**
+
+>**Remitido a:**
 
 >**Fecha**: 10/04/2016
 
 >--
 
->#####**Descripción detallada del fallo:**
+>#####**Cambio solicitado:**
 >
 
 >--
->#####**Forma de reproducirlo:**
+>#####**Impacto en el sistema:**
 >
 
 >--
->#####**Segmento de código (opcional):**
+>#####**Beneficios del cambio:**
 
->```javascript
-public class HolaMundo {
-       public static void main(String[] args) {
-          System.out.println("¡Hola, mundo!");
-       }
-}
-```
+>--
+>#####**Costo del cambio:**
+
+>--
+>#####**Documentación Auxiliar:**
+
 ---
 
 --
