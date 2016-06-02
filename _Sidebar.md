@@ -1,3 +1,5 @@
+<img src="http://s18.postimg.org/s9i419ltl/Se_dice_At_mico.jpg" width="150" height="150"</p>
+---
 **Plan CM**
 * [[Introducción]]
 * [[Gestión del CM]]
