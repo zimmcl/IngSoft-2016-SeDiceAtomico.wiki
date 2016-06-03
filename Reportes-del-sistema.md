@@ -1,15 +1,8 @@
-<H2 align=center>Resportes del sistema</H2>
+<H2 align=center>Resportes del sistema <a href="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico"><img width="45" src="https://cdn.travis-ci.org/images/travis-mascot-150-3791701416eeee8479e23fe4bb7edf4f.png"></a></H2>
 
 <table>
     <tr valign="top">
-        <td width="25%" align=center>Rama1<br><img width="133" src="https://travis-ci.org/zimmcl/SeDiceAtomico.svg?branch=master"></a></td>
-        <td width="25%" align=center>Rama1<br><img width="133" src="https://travis-ci.org/zimmcl/SeDiceAtomico.svg?branch=master"></a></td>
-        <td width="25%" align=center>Rama1<br><img width="133" src="https://travis-ci.org/zimmcl/SeDiceAtomico.svg?branch=master"></a></td>
-        <td width="25%">Calendar View<br><a href="https://travis-ci.org/zimmcl/SeDiceAtomico"><img width="133" src="https://travis-ci.org/zimmcl/SeDiceAtomico.svg?branch=master"></a></td>
-    </tr>
-  <tr valign="top">
-        <td width="25%" align=center>Rama1<br><img width="133" src="https://travis-ci.org/zimmcl/SeDiceAtomico.svg?branch=master"></a></td>
-        <td width="25%" align=center>Rama1<br><img width="133" src="https://travis-ci.org/zimmcl/SeDiceAtomico.svg?branch=master"></a></td>
-        <td width="25%" align=center>Rama1<br><img width="133" src="https://travis-ci.org/zimmcl/SeDiceAtomico.svg?branch=master"></a></td>
-        <td width="25%">Calendar View<br><a href="https://travis-ci.org/zimmcl/SeDiceAtomico"><img width="133" src="https://travis-ci.org/zimmcl/SeDiceAtomico.svg?branch=master"></a></td>
-    </tr>
+        <td width="25%" align=center>master<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=master"></a></td>
+        <td width="25%" align=center>Rama<br><img width="133" src=""></a></td>
+        <td width="25%" align=center>Rama<br><img width="133" src=""></a></td>
+        <td width="25%" align=center>Rama<br><img width="133" src=""></a></td>
