@@ -13,7 +13,7 @@
 
 **Data**: Dedicada al almacenamiento y lectura de archivos a ser usados en la aplicación como por ejemplo archivos de parámetros o de almacenamiento temporal.
  
-**Docs**: Documentación requerida para el desarrollo de la aplicación como diagrama de clases, descripción de requerimientos funcionales, descripción de la aplicación entre otros que sean útiles para el desarrollo de la aplicación, no es permitido definir el nombre del archivo relacionado con fechas.
+**Docs**: Documentación requerida para el desarrollo de la aplicación como diagrama de clases, descripción de requerimientos funcionales, requerimientos no funcionales, historial de revisiones, y cualquier otro documento necesario para la evolución del proyecto o generado a partir de él.
 
 **Test**: Se contiene una estructura definida para la ejecución de pruebas automáticas.
 
