@@ -1,9 +1,10 @@
 
-<H2 align=center>Esquema de directorio e identificación de archivos<H2>
->{Falta texto}
+<H2 align=center>Esquema de directorio e identificación de archivos</H2>
+
+<H4 align=center>Aquí detallamos la estructura del sistema de ficheros de nuestro sistema, y la nomenclatura de los artefactos bajo control de versión.</H4>
 
 ### Esquema de directorios
-<p align=justify>La estructura de carpetas definida para la aplicación CALCULADORA POR LÍNEA DE COMANDO es la siguiente:</p>
+<p align=justify>La estructura de carpetas definida para la aplicación <b>CintaMatrix 300</b> es la siguiente:</p>
 
 <p align="center">
 <img src="http://s30.postimg.org/y0l25xdml/image.png" width="150" height="200"</p>
@@ -20,7 +21,7 @@
 ### Normas de etiquetado y nombramiento de archivos
 La nomenclatura para los artefactos del proyecto, ya sean estos documentos, planes, modelos, etc., seguirá el siguiente patrón, con excepción de aquellos artefactos ya construidos o que no puedan ser renombrados:
         	
-> **SCC.DIS.T.NombreArtefacto**
+> **SCC.DIS.T.NombreArtefacto-X.Y.Z**
  
 En donde,
 **SCC**: Sigla para identificar de manera única al proyecto SIMULADOR CINTA DE CORRER.
@@ -43,6 +44,12 @@ En donde,
 - S: Segmento de código fuente.
  
 **NombreArtefacto**: Nombre descriptivo del artefacto, no debe contener espacios y cada palabra debe empezar con su primera letra en mayúscula, debe incluir su extensión.
+
+**X.Y.Z**: Versión del artefacto bajo control de versión.
+
+ * X: Aplicable a la versión inicial o en el caso de que ésta sufra los cambios suficientemente significativos que modifiquen la naturaleza original del artefacto.
+ * Y: Aplicable cuando se le adiciona información consistente con la naturaleza del artefacto.
+ * Z: Aplicable cuando se corrigen errores o aplican cambios menores en la apariencia del artefacto.
  
 Ejemplos:
 > SCC.REQ.D.DocumentoVisión.docx (Documento de Visión del proyecto SCC)
