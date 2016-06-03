@@ -2,7 +2,7 @@
 <H2 align=center>Esquema de directorio e identificación de archivos</H2>
 
 <H4 align=center>Aquí detallamos la estructura del sistema de ficheros de nuestro sistema, y la nomenclatura de los artefactos bajo control de versión.</H4>
-
+--
 ### Esquema de directorios
 <p align=justify>La estructura de carpetas definida para la aplicación <b>CintaMatrix 300</b> es la siguiente:</p>
 
