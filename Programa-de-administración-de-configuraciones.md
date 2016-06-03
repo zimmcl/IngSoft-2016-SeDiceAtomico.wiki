@@ -82,11 +82,13 @@ En donde,
 
 |Tipo|Descripcion|
 |:--|:--|
-|CONF|Archivos de configuración|
+|CNF|Archivos de configuración|
 |MOD|Modelo del sistema|
 |VIS|Vista del sistema|
 |CON|Controlador del sistema|
-|TEST|Pruebas de sistema|
+|ADP|Adaptador del sistema|
+|CLS|Clase del sistema|
+|PRB|Pruebas de sistema|
 |FIX|Solución de errores|
 
  Ejemplo:  
