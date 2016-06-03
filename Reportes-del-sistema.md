@@ -5,5 +5,5 @@
     <tr valign="top">
         <td width="25%" align=center>Rama **master**<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=master"></a></td>
         <td width="25%" align=center>Rama **SCC-DOF1**<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1"></a></td>
-        <td width="25%" align=center>Rama<br><img width="133" src=""></a></td>
+        <td width="25%" align=center>Rama **SCC-DOF1-G**<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-G"></a></td>
         <td width="25%" align=center>Rama<br><img width="133" src=""></a></td>
