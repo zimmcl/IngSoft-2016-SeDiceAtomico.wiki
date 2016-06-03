@@ -67,7 +67,7 @@ En donde,
 
 **PROYE**: Abreviación de máximo cinco (5) caracteres para identificar de manera única el proyecto o la aplicación.
 
-**DES**: Describe el tipo de desarrollo que se realizará en la rama, pudiendo ser este OF: oficial y NOF: no oficial.
+**DES**: Describe el tipo de desarrollo que se realizará en la rama, pudiendo ser este DOF: oficial y DNOF: no oficial.
 
 **#**: Número de la rama. Se recomienda respetar el orden creciente.
 
@@ -90,11 +90,11 @@ En donde,
 |FIX|Solución de errores|
 
  Ejemplo:  
-> SCC-OF1      Rama 1 para el Desarrollo Oficial.
+> SCC-DOF1      Rama 1 para el Desarrollo Oficial.
 
-> SCC-OF1 --> EZ-TEST  Rama EZ-TEST de SCC-OF1 para el desarrollo de test llevada a cabo por EZ.  
+> SCC-DOF1 --> EZ-TEST  Rama EZ-TEST de SCC-DOF1 para el desarrollo de test llevada a cabo por EZ.  
 
-> SCC-NOF1     Rama 1 para el Desarrollo No Oficial.
+> SCC-DNOF1     Rama 1 para el Desarrollo No Oficial.
 
 |**Aclaración:**|
 |:--|
