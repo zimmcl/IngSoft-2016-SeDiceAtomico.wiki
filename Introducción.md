@@ -1,7 +1,7 @@
 ---
 <H2 align=center>Plan de Gestión de las Configuraciones</H2>
 
-<H3 align=center>PROYECTO: SIMULADOR DE CINTA DE CORRER</H3>
+<H3 align=center>PROYECTO: SIMULADOR CINTA DE CORRER</H3>
 
 <p align="center">
 <img src="http://todofitness.blogs.elle.es/files/2015/07/corriedo-en-cinta.jpg"</p>
@@ -10,7 +10,7 @@
 
 <H2 align=left>Introducción</H2>
 
-<H4 align=center>El objetivo de este documento es presentar la estrategia general para la Administración de Configuraciones de la aplicación SIMULADOR CINTA DE CORRER</H4>
+<H4 align=center>El objetivo de este documento es presentar la estrategia general para la Administración de Configuraciones de la aplicación SIMULADOR CINTA DE CORRER, comercialmente conocida como CintaMatrix 300</H4>
 
 ---
 
