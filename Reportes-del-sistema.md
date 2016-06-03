@@ -6,7 +6,7 @@
         <td width="25%" align=center>master<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=master"></a></td>
         <td width="25%" align=center>SCC-DOF1-EZ<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-EZ"></a></td>
         <td width="25%" align=center>SCC-DOF1-GA<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-G"></a></td>
-        <td width="25%" align=center>SCC-DOF1-MC<br><img width="133" src=""></a></td>
+        <td width="25%" align=center>SCC-DOF1-MC<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-MA"></a></td>
 
 <tr valign="top">
          <td width="25%" align=center>SCC-DOF1<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1"></a></td>
