@@ -6,13 +6,6 @@
 <p align="center">
 <img src="http://todofitness.blogs.elle.es/files/2015/07/corriedo-en-cinta.jpg"</p>
 
-***
-<H4 align=left>Historial de revisiones</H4>
-
-| Versión | Fecha    | Sumario de cambios |
-| ------- | -------- | ------------------ |
-| 1.0.0   | 20/05/16 | Documento inicial  |
-
 ---
 
 <H2 align=left>Introducción</H2>
