@@ -31,6 +31,6 @@ Se utilizará el issues del github para gestionar defectos
 
 | Campo    |                               Valor            |
 | -------- | ---------------------------------------------- |
-|Dirección | https://github.com/zimmcl/SeDiceAtomico/issues |
+|Dirección | https://huboard.com/zimmcl/SeDiceAtomico |
 
 ---
