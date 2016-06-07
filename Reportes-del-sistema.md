@@ -10,14 +10,14 @@
 
 <tr valign="top">
          <td width="25%" align=center><br><img width="133" src=""></a></td>
-        <td width="25%" align=center>SCC-DOF1-EZ- **VIS** <br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-EZ-VIS"></a></td>
+        <td width="25%" align=center>SCC-DOF1-EZ-  **VIS** <br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-EZ-VIS"></a></td>
         <td width="25%" align=center>SCC-DOF1-GA-**CON**<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-GA-CON"></a></td>
         <td width="25%" align=center>SCC-DOF1-MC- **ADP**<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-MA"></a></td>
 
 <tr valign="top">
          <td width="25%" align=center><br><img width="133" src=""></a></td>
         <td width="25%" align=center>SCC-DOF1-EZ-<br><img width="133" src=""></a></td>
-        <td width="25%" align=center>SCC-DOF1-GA-**PRB**<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-GA-PRB"></a></td>
+        <td width="25%" align=center>SCC-DOF1-GA- **PRB**<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-GA-PRB"></a></td>
         <td width="25%" align=center>SCC-DOF1-MC-<br><img width="133" src=""></a></td>
 
 <tr valign="top">
@@ -29,5 +29,5 @@
 <tr valign="top">
          <td width="25%" align=center><br><img width="133" src=""></a></td>
         <td width="25%" align=center>SCC-DOF1-EZ-<br><img width="133" src=""></a></td>
-        <td width="25%" align=center>SCC-DOF1-GA-**CLS**<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-GA-CLS"></a></td>
+        <td width="25%" align=center>SCC-DOF1-GA- **CLS**<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-GA-CLS"></a></td>
         <td width="25%" align=center>SCC-DOF1-MC-<br><img width="133" src=""></a></td>
