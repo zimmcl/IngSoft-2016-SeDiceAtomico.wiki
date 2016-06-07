@@ -10,7 +10,7 @@
 
 <tr valign="top">
          <td width="25%" align=center><br><img width="133" src=""></a></td>
-        <td width="25%" align=center>SCC-DOF1-EZ-  **VIS** <br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-EZ-VIS"></a></td>
+        <td width="25%" align=center>SCC-DOF1-EZ - **VIS** <br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-EZ-VIS"></a></td>
         <td width="25%" align=center>SCC-DOF1-GA-**CON**<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-GA-CON"></a></td>
         <td width="25%" align=center>SCC-DOF1-MC- **ADP**<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-MA"></a></td>
 
