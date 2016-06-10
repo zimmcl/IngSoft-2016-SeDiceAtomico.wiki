@@ -20,6 +20,12 @@
 
 **Plan diseño de Arquitectura**
 * [[Introducción PA]]
+* [[Objetivos y limitaciones]]
+* [[Representación de la arquitectura]]
+* [[Descomposición vista arquitectónica]]
+* [[Tamaño y desempeño]]
+* [[Calidad]]
+* [[Bibliografia]]
 
 **Pruebas de Software**
 
