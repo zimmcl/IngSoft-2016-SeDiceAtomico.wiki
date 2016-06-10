@@ -13,7 +13,7 @@
 <H4 align=center>El objetivo de este documento es presentar la estrategia general para la Administración de Configuraciones de la aplicación SIMULADOR CINTA DE CORRER, comercialmente conocida como CintaMatrix 300</H4>
 
 ---
-|<h6>Índice</H6>|
+|<h6 align=center>Índice</H6>|
 |:--|
 |[1. Propósito](#1)|
 |[2. Alcance](#2)  |
