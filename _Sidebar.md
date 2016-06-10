@@ -39,6 +39,3 @@
 * [[Versión 1.1.0]]
 * [[Historial de revisiones]]
 
-**Acceso rápido**
-
-* [[Comandos Github]]
