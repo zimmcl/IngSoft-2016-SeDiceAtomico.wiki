@@ -20,5 +20,5 @@
 |<p align=center>Versión</p>|<p align=center>Fecha</p>|<p align=center>Cambio</p>|
 | :-------------- | :------- |:--------| 
 | 1.0.0  | 30/05/2016  | Documento inicial. Plan CM  |
-| 1.1.0  | 05/06/2016  | Documento diseño de arquitectura   |
+| 1.1.0  | 10/06/2016  | Documento diseño de arquitectura   |
 |  |   |  |
