@@ -12,8 +12,6 @@
 * [[Política de respaldo de información]]
 * [[Anexo]]
  * [[Formularios]]
- * [[Documentación]]
- * [[Diagramas]]
 
 **Requerimiento** 
 
@@ -25,7 +23,6 @@
 * [[Descomposición vista arquitectónica]]
 * [[Tamaño y desempeño]]
 * [[Calidad]]
-* [[Bibliografia]]
 
 **Pruebas de Software**
 
