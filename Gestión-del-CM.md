@@ -1,13 +1,13 @@
 
 <H2 align=centerr>Gestión del CM</H2>
 
-<p align=justify>Las actividades del proyecto SIMULADOR DE CINTA DE CORRER serán coordinadas por una persona, el GPCM. Adicionalmente se incluye una persona de respaldo.
+<p align=justify>Las actividades del proyecto SIMULADOR DE CINTA DE CORRER serán coordinadas por una persona, el GPCM. Adicionalmente se incluyen 2 persona de respaldo.
 Las actividades, procesos, procedimientos y políticas del presente documento deberán ser seguidos por todos los miembros del proyecto. Es responsabilidad de cada persona aplicarla de manera adecuada, de acuerdo con su rol/función.</p>
 
 
-| Función | Titular | Suplente |
-| --------|---------|-------|
-| GPCM  | Nombre   | Nombre    |
+| Función | Titular | Primer Suplente | Segundo Suplente |
+| :--:|:--:|:--:|:--|
+| GPCM  | Armando, Gaspar | Ceballos, Matías | Zimmel, Ezequiel|
 
 ---
 <H3 align=left>Roles y Responsabilidades</H3>
