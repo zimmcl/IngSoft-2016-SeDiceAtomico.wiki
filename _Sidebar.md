@@ -10,7 +10,7 @@
 * [[Gestión de seguimiento de defectos]]
 * [[Liberación de código]]
 * [[Política de respaldo de información]]
-* [[Anexo]]
+* Anexo
  * [[Formularios]]
 
 **Requerimiento** 
