@@ -9,16 +9,16 @@
 
 ---
 
-|     NOMBRE       |    DNI    | CONTACTO |
-| :--------------: | :-------: |:--------:| 
+|<p align=center>NOMBRE</p>|<p align=center>DNI</p>|<p align=center>CONTACTO</p>|
+| :-- | :-- |:-- | 
 | Armango, Gaspar  | 38333248  | gasparmando@hotmail.com  |
 | Ceballo, Matías  | 35557211  | m.lionel.tkd@gmail.com   |
 | Zimmel, Ezequiel | 33382573  | ezequielzimmel@gmail.com |
 
 ---
 <H4 align=center>Historial de revisiones de la WIKI</H4>
-|     Versión      |    Fecha  | Cambio |
-| :--------------: | :-------: |:--------:| 
+|<p align=center>Versión</p>|<p align=center>Fecha</p>|<p align=center>Cambio</p>|
+| :-------------- | :------- |:--------| 
 | 1.0.0  | 30/05/2016  | Documento inicial. Plan CM  |
 | 1.1.0  | 05/06/2016  | Documento diseño de arquitectura   |
 |  |   |  |
