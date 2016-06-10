@@ -15,6 +15,10 @@
  * [[Documentación]]
  * [[Diagramas]]
 
+**Requerimiento** 
+
+**Plan diseño de Arquitectura**
+
 **Pruebas de Software**
 
 * [[Prueba de unidad]]
