@@ -11,6 +11,14 @@
 
 |     NOMBRE       |    DNI    | CONTACTO |
 | :--------------: | :-------: |:--------:| 
-| Armango, Gaspar  |           |          |
-| Ceballo, Matías  |           |          |
+| Armango, Gaspar  | 38333248  | gasparmando@hotmail.com  |
+| Ceballo, Matías  | 35557211  | m.lionel.tkd@gmail.com   |
 | Zimmel, Ezequiel | 33382573  | ezequielzimmel@gmail.com |
+
+---
+<H4 align=center>Historial de revisiones de la WIKI</H4>
+|     Versión      |    Fecha  | Cambio |
+| :--------------: | :-------: |:--------:| 
+| 1.0.0  | 30/05/2016  | Documento inicial. Plan CM  |
+|   |   |    |
+|  |   |  |
