@@ -15,18 +15,18 @@
 ---
 |<h6>Índice</H6>|
 |:--|
-|[1. Propósito](1)|
-|[2. Alcance](2)  |
-|[3. Terminología](3)|
-|[4. Referencia](4) |
-|[5. Herramientas](5)| 
+|[1. Propósito](#1)|
+|[2. Alcance](#2)  |
+|[3. Terminología](#3)|
+|[4. Referencia](#4) |
+|[5. Herramientas](#5)| 
 
-<a href="1"></a>
+<a name="1"></a>
 <H3 align=left>Propósito</H3>
 <p align: justify>Este documento describe las actividades de gestión de configuración de software que deben ser llevadas a cabo durante el proceso de desarrollo del proyecto. Aquí se definen tanto los artefactos que se pondrán bajo control de configuración como los procedimientos que deben ser seguidos por los integrantes del equipo de trabajo.</p>
 --
 
-<a href="2"></a>
+<a name="2"></a>
 <H3 align=left>Alcance</H3>
 <p align: justify>El tiempo de duración del proyecto está limitado a 6 semanas, por lo tanto se busca una rápida respuesta a los cambios.
 El Modelo de Proceso se basa en un desarrollo iterativo e incremental, buscando en cada iteración la evolución de los componentes, agregando más opciones de requerimientos y logrando así un producto más completo y acorde a las necesidades del cliente.
@@ -43,7 +43,7 @@ Ateniéndose a las condiciones fijadas, se propone:
 
 --
 
-<a href="3"></a>
+<a name="3"></a>
 <H3 align=left>Terminología</H3>
 - SCC	Simulador de cinta de correr.
 - CCB 	(Change Control Board) Comité de Control de Cambios.
@@ -66,13 +66,13 @@ Ateniéndose a las condiciones fijadas, se propone:
 
 --
 
-<a href="4"></a>
+<a name="4"></a>
 <H3 align=left>Referencia</H3>
 [1] ANSI/IEEE Std 828-1990, IEEE Standard for Software Configuration Management Plans.
 
 --
 
-<a href="5"></a>
+<a name="5"></a>
 <H3 align=left>Herramientas</H3>
 
 | <H5 align=center>NOMBRE</H5> | <H5 align=center>USO</H5> |
