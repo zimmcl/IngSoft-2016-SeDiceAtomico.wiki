@@ -1,14 +1,24 @@
 <H2 align=center>GESTIÓN DE CONFIGURACIÓN Y CONTROL DEL CAMBIO</H2>
+
+|<h6 align=center>Índice</H6>|
+|:--|
+|[1. Propósito](#1)|
+|[2. Alcance](#2)  |
+|[3. Comité de control de cambios](#3)|
+|[4. Proceso de solicitud de cambio](#4) |
 ---
 
+<a name="1"></a>
 ###Propósito
 <p align=justify>El CCB se encarga de analizar el impacto de los cambios desde un punto de vista estratégico y organizacional, más que desde el punto de vista técnico. Decide si el cambio en cuestión es económicamente rentable.</p>
 
 --
+<a name="2"></a>
 ### Alcance
 <p align=justify>La gestión del cambio es un proceso que ocurre después que la documentación y el código fuente del producto de referencia es aprobado. Los cambios incluyen variaciones en el enfoque de la documentación original debido a la simulación o resultados de pruebas o peticiones externas de cambios en las características o funcionalidades del producto.</p>
 
 --
+<a name="3"></a>
 ### Comité de Control de Cambios
 <p align=justify>El CCB es un comité que asegura que cada cambio se considera adecuado por todas las partes y está autorizado antes de su aplicación. El CCB es responsable de aprobar, supervisar y controlar las solicitudes de cambio, de establecer líneas de base de los elementos de configuración.
 El ámbito de trabajo será la de aprobar / rechazar los cambios necesarios en los requerimientos, diseño, arquitectura, herramientas y documentación. Las decisiones se tomarán sobre las acciones que deben tomarse en base al aseguramiento de la calidad del producto y del estado del producto después de cada ciclo de pruebas.
@@ -50,7 +60,7 @@ Analizar los riesgos a los cuales se expone el proyecto de acuerdo al nivel de r
 - Garantizar el acceso a la documentación necesario.
 
 --
-
+<a name="4"></a>
 ### Proceso de solicitud de Cambios
 <p align=justify>Cada vez que se realiza una solicitud de cambio mayor es necesario llenar un formulario que  quede registrado en el repositorio, toda la información necesaria debe ser diligenciada y entregada al responsable de recibir esta solicitud.</p>
 
@@ -65,9 +75,9 @@ Analizar los riesgos a los cuales se expone el proyecto de acuerdo al nivel de r
 
 El control de cambios se lleva a cabo de la siguiente manera:
 
-1. Se envía un Formulario de solicitud de cambio respetando el formato (llenar Anexo1: Formulario de solicitud de cambio).
+1. Se envía un Formulario de solicitud de cambio respetando el formato ([Formulario de solicitud de cambio](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Formularios)).
 2. La CCB evalúa la petición, contemplando el impacto que puede llegar a tener y el costo de implementarlo.
-3. Si el cambio se aprueba, se planifica (llenar Anexo2: Formulario de cambio), sino queda sujeto a una lista de priorización a futuro (los cambios no se desechan).
+3. Si el cambio se aprueba, se planifica ([Formulario de cambio](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Formularios)), sino queda sujeto a una lista de priorización a futuro (los cambios no se desechan).
 4. Se informa al solicitante la decisión adoptada.
 5. Se implementan los cambios fijados y aprobados.
 6. La QAG evalúa que la implementación se haya realizado conforme a lo establecido. Si se cumplieron las pautas, se cierra el Formulario de cambio. De lo contrario se realizan los ajustes notificados por la QAG.
