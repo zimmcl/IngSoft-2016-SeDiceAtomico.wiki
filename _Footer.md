@@ -11,6 +11,3 @@
 
 | [[Versión 1.0.0]] | [[Versión 1.1.0]] | [[Historial de revisiones]] |
 
-<H5 align=center>Acceso rápido</H5>
-
-| [[Comandos Github]] |
