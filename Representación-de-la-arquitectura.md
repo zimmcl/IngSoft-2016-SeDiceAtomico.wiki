@@ -65,3 +65,5 @@ Al final de esta fase, el SCC debe ser un sistema completamente diseñado, imple
 
 El despliegue del SCC tendrá lugar durante la <b>fase de transición</b>. Una vez que la versión beta del SCC ha sido puesto en libertad, los problemas en el sistema que se presenten serán registrados y corregidos, y una nueva versión del sistema será liberada. 
 Se continúa este proceso hasta que se hayan satisfecho todos los requerimientos nuevos y heredados del sistema.
+
+---
