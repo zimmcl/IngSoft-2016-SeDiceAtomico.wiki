@@ -58,7 +58,7 @@ El SCC, sigue el estilo arquitectónico de tres capas: **capa de presentación**
 
 Durante la <b>fase inicial</b>,se definirán el modelo de negocio, [documento de visión](), [especificación de requerimientos]() y [diagrama de requerimientos](). Además se incluyen los criterios necesarios para el buen desarrollo del sistema, una estimación de los recursos necesarios para completar el sistema, y ​​un calendario de los principales hitos. El [documento de visión]() define el alcance y el objetivo de alto nivel del proyecto ayudando a establecer expectativas, reducir riesgo e identificar principales grupos de interés del proyecto.
 
-Durante la <b>fase de elaboración</b>, se seleccionan los [caso de uso]() que permiten definir la arquitectura base del sistema. Se trabaja con [diagrama de clase] y [diagrama de secuencia].
+Durante la <b>fase de elaboración</b>, se seleccionan los [caso de uso]() que permiten definir la arquitectura base del sistema. Se trabaja con [diagrama de clase]() y [diagrama de secuencia]().
 
 Durante la <b>fase de construcción</b>, el SCC será desarrollado y probado de forma incremental e iterativa. El desarrollo implica la cobertura completa de los requisitos de software siguiendo los diferentes diagramas UML definidos anteriormente. Contempla la adición de requerimientos faltantes. 
 Al final de esta fase, el SCC debe ser un sistema completamente diseñado, implementado y probado que está listo para ser desplegado para su uso.
