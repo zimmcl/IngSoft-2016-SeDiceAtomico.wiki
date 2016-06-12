@@ -21,4 +21,4 @@
 | :-------------- | :------- |:--------| 
 | 1.0.0  | 30/05/2016  | Documento inicial. Plan CM  |
 | 1.1.0  | 10/06/2016  | Documento diseño de arquitectura   |
-|  |   |  |
+| 1.2.0 | 11/06/2016  | Documento de requerimientos |
