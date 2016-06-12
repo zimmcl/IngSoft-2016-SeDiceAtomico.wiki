@@ -67,6 +67,5 @@ Este documento consta de 7 secciones, que se describen a continuación:
 *  La sección 4 describe los cinco puntos de vista en el que la documentación del sistema se divide siguiendo el Rational Unified Process (RUP). Una representación visual de estos cinco puntos de vista se puede ver en el diagrama del desarrollo del software del sistema.
 *  Sección 5 de este documento habla de otras consideraciones del sistema, tales como el tamaño y el rendimiento del sistema.
 *  Sección 6 describe algunos problemas de calidad del sistema.
-*  Sección 7 es una bibliografía de las referencias utilizadas para crear este documento.
 
 ---
