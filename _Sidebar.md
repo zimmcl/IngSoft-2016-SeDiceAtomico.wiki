@@ -16,7 +16,7 @@
 **Requerimiento** 
 * [[Introducción RQ]]
 * [[Descripción general]]
-* [[Definición requerimientos del sistema]]
+* [[Definición Requerimientos del Sistema]]
 
 **Plan diseño de Arquitectura**
 * [[Introducción PA]]
