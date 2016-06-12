@@ -90,6 +90,7 @@ En donde,
 |CLS|Clase del sistema|
 |PRB|Pruebas de sistema|
 |FIX|Solución de errores|
+|PTN|Nuevo patrón a implementar|
 
  Ejemplo:  
 > SCC-DOF1      Rama 1 para el Desarrollo Oficial.
