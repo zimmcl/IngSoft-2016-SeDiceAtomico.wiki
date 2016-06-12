@@ -4,8 +4,7 @@
 |:--|
 |[1. Vistas de Arquitectura](#1)|
 |[2. Patrón de diseño de arquitectura](#2)|
-|[3. Estilo de la arquitectura](#3)|
-|[4. Proceso de arquitectura](#4)|
+|[3. Proceso de arquitectura](#3)|
 
 ---
 
@@ -37,19 +36,6 @@ En el proyecto la Vista implementará el patrón de diseño **Composite**, el Co
  
 --
 <a name="3"></a>
-<H4>Estilo de la arquitectura</H4>
-El SCC, sigue el estilo arquitectónico de tres capas: **capa de presentación**, **capa de negocio**, y el **capa de datos**. La siguiente es una descripción sencilla de lo que se incluirá en cada uno de los niveles:
-
-{AGREGAR IMAGEN}
-
-• **Nivel de presentación**: se utiliza para dar formato y presentar la información al usuario.
-
-• **Nivel de negocio**: utilizado para implementar la lógica que impulsará el sistema y la razón por la que existe el sistema.
-
-• **Nivel de datos**: es la encargada de almacenar los datos que el sistema puede utilizar.
-
---
-<a name="4"></a>
 <H4>Proceso de arquitectura</H4>
 <p align=justify>SCC sigue el Rational Unified Process (RUP), cuyo objetivo es permitir la producción de software de alta calidad que satisfaga las necesidades del usuario final dentro del tiempo establecido. El RUP es un proceso iterativo dividido en cuatro fases: <b>inicio</b> (establecimiento y modelado del proyecto y de los requisitos), <b>elaboración</b> (establecimiento del plan del proyecto y la arquitectura del sistema), la <b>construcción</b> (la implementación del sistema), y la <b>transición</b> (garantizar que se tiene un producto preparado para su entrega a la comunidad).
 </p>
