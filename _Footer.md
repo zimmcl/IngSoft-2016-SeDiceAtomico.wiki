@@ -16,5 +16,5 @@
 
 <H5 align=center>Release</H5>
 
-| [[Versión 1.0.0]] | [[Versión 1.1.0]] | [[Historial de revisiones]] |
+| [[Versión 1.0.0]] | [[Historial de revisiones]] |
 
