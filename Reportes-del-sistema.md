@@ -30,4 +30,4 @@
          <td width="25%" align=center><br><img width="133" src=""></a></td>
         <td width="25%" align=center><br><img width="133" src=""></a></td>
         <td width="25%" align=center>SCC-DOF1-GA- **CLS**<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-GA-CLS"></a></td>
-        <td width="25%" align=center><br><img width="133" src=""></a></td>
+        <td width="25%" align=center><br>SCC-DOF1-MA- **VIS**<img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-MA-VIS"></a></td>
