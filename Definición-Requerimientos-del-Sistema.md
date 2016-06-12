@@ -28,6 +28,16 @@ En la siguiente tabla se muestra la lista de requerimientos funcionales del sist
 |RF-12|Apagar música|Permite al usuario apagar la música de ambiente|
 |RF-13|Finalizar aplicación|Permite al usuario cerrar la aplicación|
 |RF-14|Ayuda|Permite al usuario ver la ayuda que brinda el sistema|
+|RF-15|Pausa|Permite al usuario pausar y reanudar el funcionamiento|
+|RF-16|Cierre de ventana|Permite al usuario cerrar las ventanas individuales|
+|RF-17|Visualizacion de velocidad|Permite al usuario ver la velocidad actual|
+|RF-18|Barra de progreso|Una barra muestra el progreso de la cantidad de metros recorridos en la vuelta|
+|RF-19|Animacion|Una animacion permite al usuario tener una idea general de la velocidad actual|
+
+
+
+
+
 
 --
 <a name="2"></a>
@@ -42,3 +52,10 @@ En la siguiente tabla se muestra la lista de requerimientos no funcionales que c
 |RNF-04|El sistema deberá ser diseñado según el patrón de arquitectura MVC|
 |RNF-05|El tiempo de respuesta de cualquier interacción del usuario con la interfaz no debe superar el segundo|
 |RNF-06|El sistema deberá tener una interfaz gráfica sencilla y amigable, basada en menús, ventanas y botones de acción|
+|RNF-07|El sistema debe ser capaz de procesar 4 vistas a la vez, cada una con su propio modelo y controlador|
+|RNF-08|El tiempo maximo de respuesta al apretar un boton debe ser menor a 500ms|
+|RNF-09|El tiempo de activacion del producto (obtencion de licensia) no debe superar la hora
+|RNF-10|El sistema debe bloquear las funcionalidades completas hasta que se adquiera una licencia
+|RNF-11|El uso simultaneo de varias vistas, modelos y controladores no debe ser fuente de conflictos de funcionamiento
+
+
