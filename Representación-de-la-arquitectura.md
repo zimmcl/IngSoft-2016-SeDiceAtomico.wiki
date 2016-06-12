@@ -15,7 +15,7 @@ Modelar, implementar y documentar un sistema requiere que el sistema se ve desde
  
 1. **_Vista lógica_**: enfocada en la descripción de la estructura y funcionalidad del sistema. Los diagramas UML que se utilizan son: 
  * [Diagrama de Clase]()
- * [Diagrama de Secuencia]()
+ * [Diagrama de Secuencia](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Diagramas-de-Secuencia)
 2. **_Vista de desarrollo_**: enfocada en la administración de los artefactos de software. Los diagramas UML que se utilizan son:
  * [Diagrama de Componentes]()
  * [Diagrama de Paquetes]() 
