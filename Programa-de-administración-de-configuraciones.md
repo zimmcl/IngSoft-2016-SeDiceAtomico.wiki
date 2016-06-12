@@ -120,6 +120,6 @@ Ejemplo:
 --
 
 ### Mapa
-[Mapa de Ramas y Fusiones](http://s2.subirimagenes.com/imagen/previo/thump_9603757scc.jpg)
+![Mapa de Ramas y Fusiones](http://s33.postimg.org/4f6cczhfj/SCC_CM_M_Esquema_Ramificaci_n_1_0_0.jpg)
 
 ---
