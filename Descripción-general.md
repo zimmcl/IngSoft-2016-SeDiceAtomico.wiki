@@ -54,5 +54,5 @@ Queda sujeto a modificación en función de la evolución del proyecto.
 El sistema debe controlar el acceso de cada persona para retornar la información asociada correctamente.
  * <H5>Requisitos de lenguaje</H5>
 Todo el material que se realice para el usuario y la aplicación debe de estar en lenguaje español.
- * <H5>Requisitos de fiabilidad</H5>
 
+---
