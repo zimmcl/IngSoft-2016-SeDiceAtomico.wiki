@@ -26,10 +26,9 @@ Modelar, implementar y documentar un sistema requiere que el sistema se ve desde
 5. **Escenario**: describir secuencias de interacciones entre objetos, y entre procesos. El diagrama UML a utilizar es:
  * [Casos de uso](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Descripci%C3%B3n-general#diagrama-de-casos-de-uso)  
 
-<p align="center">
-<img src="http://s33.postimg.org/a6rwgq2rj/4_1_Arquitectura.png" width="400" height="300"</p>
+![Arquitectura](http://s33.postimg.org/a6rwgq2rj/4_1_Arquitectura.png)
 
-
+--
 <a name="2"></a>
 <H4>Patrón de diseño de arquitectura</H4>
 El patrón de diseño utilizado para crear el SCC es el patrón de diseño MVC (Modelo Vista Controlador). El patrón de diseño MVC separa claramente el comportamiento, la presentación y el control de la aplicación. La modularidad de este patrón de diseño permite una fácil reutilización de código, un control más centralizado, errores más fáciles de localizar y código más fácil de modificar.
