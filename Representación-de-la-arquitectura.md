@@ -24,7 +24,7 @@ Modelar, implementar y documentar un sistema requiere que el sistema se ve desde
 4. **_Vista física_**: relacionada con la topología de componentes de software en la capa física, así como las conexiones físicas entre los componentes. El diagrama UML a utilizar es:
  * [Diagrama de despliegue]()
 5. **Escenario**: describir secuencias de interacciones entre objetos, y entre procesos. El diagrama UML a utilizar es:
- * [Casos de uso]()  
+ * [Casos de uso](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Descripci%C3%B3n-general#diagrama-de-casos-de-uso)  
 
 {IMAGEN}
 
