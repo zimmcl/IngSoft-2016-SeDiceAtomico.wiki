@@ -42,7 +42,7 @@ En el proyecto la Vista implementará el patrón de diseño **Composite**, el Co
 
 {AGREGAR IMAGEN}
 
-Durante la <b>fase inicial</b>,se definirán el modelo de negocio, [documento de visión](), [especificación de requerimientos]() y [diagrama de requerimientos](). Además se incluyen los criterios necesarios para el buen desarrollo del sistema, una estimación de los recursos necesarios para completar el sistema, y ​​un calendario de los principales hitos. El [documento de visión]() define el alcance y el objetivo de alto nivel del proyecto ayudando a establecer expectativas, reducir riesgo e identificar principales grupos de interés del proyecto.
+Durante la <b>fase inicial</b>,se definirán el modelo de negocio, [documento de visión](), [especificación de requerimientos](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Definici%C3%B3n-Requerimientos-del-Sistema) y [diagrama de requerimientos](). Además se incluyen los criterios necesarios para el buen desarrollo del sistema, una estimación de los recursos necesarios para completar el sistema, y ​​un calendario de los principales hitos. El [documento de visión]() define el alcance y el objetivo de alto nivel del proyecto ayudando a establecer expectativas, reducir riesgo e identificar principales grupos de interés del proyecto.
 
 Durante la <b>fase de elaboración</b>, se seleccionan los [caso de uso]() que permiten definir la arquitectura base del sistema. Se trabaja con [diagrama de clase]() y [diagrama de secuencia]().
 
