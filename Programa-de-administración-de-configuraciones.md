@@ -120,6 +120,6 @@ Ejemplo:
 --
 
 ### Mapa
-![Mapa de Ramas y Fusiones](http://s2.subirimagenes.com/imagen/previo/thump_9603757scc.jpg)
+[Mapa de Ramas y Fusiones](http://s2.subirimagenes.com/imagen/previo/thump_9603757scc.jpg)
 
 ---
