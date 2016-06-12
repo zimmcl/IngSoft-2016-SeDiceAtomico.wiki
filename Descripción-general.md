@@ -24,6 +24,10 @@ El sistema SCC permitirá realizar las siguientes funciones:
  5. <b>Publicación de información</b>: El sistema actualizará la información personal y la desplegará en la interfaz de usuario.
  6. <b>Navegación</b>: El usuario podrá utilizar el sistema SCC.
 
+
+##### Diagrama de Casos de Uso
+![](http://i65.tinypic.com/1jvxgi.jpg)
+
 --
 <a name="3"></a>
 <H4>Características del usuario</H4>
