@@ -13,10 +13,10 @@
 Modelar, implementar y documentar un sistema requiere que el sistema se ve desde diferentes perspectivas. Debido a esto, la arquitectura del SCC estará representada por el modelo de vistas de arquitectura "4+1"
  
 1. **_Vista lógica_**: enfocada en la descripción de la estructura y funcionalidad del sistema. Los diagramas UML que se utilizan son: 
- * [Diagrama de Clase]()
+ * [Diagrama de Clase](#D1)
  * [Diagrama de Secuencia](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Diagramas-de-Secuencia)
 2. **_Vista de desarrollo_**: enfocada en la administración de los artefactos de software. Los diagramas UML que se utilizan son:
- * [Diagrama de Componentes]()
+ * [Diagrama de Componentes](#D2)
  * [Diagrama de Paquetes]() 
 3. **_Vista de proceso_**: enfocada en el comportamiento del sistema en tiempo de ejecución. El diagrama UML a utilizar es:
  * [Diagrama de Actividad]() 
@@ -27,7 +27,22 @@ Modelar, implementar y documentar un sistema requiere que el sistema se ve desde
 
 ![Arquitectura](http://s33.postimg.org/a6rwgq2rj/4_1_Arquitectura.png)
 
+
+<H4>Vista lógica</H4>
+<a name="D1"></a>
+<H5>Diagrama de clases</H5>
+
 --
+<a name="D2"></a>
+<H5>Diagrama de Secuencia</H5>
+
+--
+<a name="D3"></a>
+<H5>Diagrama de Paquetes</H5>
+![Paquetes](http://s33.postimg.org/53f71vs73/SCC_UML_M_Diagrama_Paquetes_1_0_0.jpg)
+
+--
+---
 <a name="2"></a>
 <H4>Patrón de diseño de arquitectura</H4>
 El patrón de diseño utilizado para crear el SCC es el patrón de diseño MVC (Modelo Vista Controlador). El patrón de diseño MVC separa claramente el comportamiento, la presentación y el control de la aplicación. La modularidad de este patrón de diseño permite una fácil reutilización de código, un control más centralizado, errores más fáciles de localizar y código más fácil de modificar.
