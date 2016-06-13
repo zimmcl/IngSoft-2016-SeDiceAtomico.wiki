@@ -17,7 +17,7 @@ Modelar, implementar y documentar un sistema requiere que el sistema se ve desde
  * [Diagrama de Secuencia](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Diagramas-de-Secuencia)
 2. **_Vista de desarrollo_**: enfocada en la administración de los artefactos de software. Los diagramas UML que se utilizan son:
  * [Diagrama de Componentes](#D2)
- * [Diagrama de Paquetes]() 
+ * [Diagrama de Paquetes](#D3) 
 3. **_Vista de proceso_**: enfocada en el comportamiento del sistema en tiempo de ejecución. El diagrama UML a utilizar es:
  * [Diagrama de Actividad]() 
 4. **_Vista física_**: relacionada con la topología de componentes de software en la capa física, así como las conexiones físicas entre los componentes. El diagrama UML a utilizar es:
