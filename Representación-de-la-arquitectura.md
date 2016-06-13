@@ -27,21 +27,17 @@ Modelar, implementar y documentar un sistema requiere que el sistema se ve desde
 
 ![Arquitectura](http://s33.postimg.org/a6rwgq2rj/4_1_Arquitectura.png)
 
+--
 
 <H4>Vista lógica</H4>
 <a name="D1"></a>
 <H5>Diagrama de clases</H5>
 
 --
-<a name="D2"></a>
-<H5>Diagrama de Secuencia</H5>
-
---
 <a name="D3"></a>
 <H5>Diagrama de Paquetes</H5>
 ![Paquetes](http://s33.postimg.org/53f71vs73/SCC_UML_M_Diagrama_Paquetes_1_0_0.jpg)
 
---
 ---
 <a name="2"></a>
 <H4>Patrón de diseño de arquitectura</H4>
