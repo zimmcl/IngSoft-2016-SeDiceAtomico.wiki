@@ -32,7 +32,7 @@ Modelar, implementar y documentar un sistema requiere que el sistema se ve desde
 <H4>Vista lógica</H4>
 <a name="D1"></a>
 <H5>Diagrama de clases</H5>
-
+![Clases](http://s33.postimg.org/4gk5fgcu7/Diagrama_de_Secuencia_Listo.png)
 --
 <a name="D3"></a>
 <H5>Diagrama de Paquetes</H5>
