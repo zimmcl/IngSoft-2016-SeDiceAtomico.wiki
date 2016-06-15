@@ -22,7 +22,7 @@
 
 <tr valign="top">
          <td width="25%" align=center><br><img width="133" src=""></a></td>
-        <td width="25%" align=center><br><img width="133" src=""></a></td>
+        <td width="25%" align=center><br>SCC-DOF1-EZ- **PTN**<img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-EZ-PTN"></a></td>
         <td width="25%" align=center>SCC-DOF1-GA-**MOD**<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-GA-MOD"></a></td>
         <td width="25%" align=center>SCC-DOF1-MA- **CON**<br><img width="133" src="https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico.svg?branch=SCC-DOF1-MA-CON"></a></td>
 
