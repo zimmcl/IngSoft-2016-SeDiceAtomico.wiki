@@ -37,6 +37,8 @@
 
 **Release**
 
-* [[Versión 1.0.0]]
+* [[Versión 1.0.0 Demo]]
+* [[Versión 1.1.0]]
+* [[Manual de Usuario]]
 * [[Historial de revisiones]]
 
