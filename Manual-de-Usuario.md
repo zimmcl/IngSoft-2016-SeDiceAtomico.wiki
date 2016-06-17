@@ -27,5 +27,15 @@
 
 --
 
-<a name=2=></a>
+<a name="2"></a>
 <H3>Conceptos importantes</H3>
+<H4>Ingreso a la aplicación</H4>
+<p align=justify>Desde el directorio donde la aplicación se encuentra alocada, realice doble clic sobre el icono nombrado <b>CintaMatrix300.jar</b>. Una vez hecha la acción se inicia la aplicación.
+A continuación se presenta la pantalla de activación de la aplicación:
+{IMAGEN}
+
+<H5>Importante</H5>
+Esta aplicación ha sido desarrollada para trabajar bajo ambiente Windows, por lo cual los usuarios del sistema deben estar familiarizados con este ambiente de trabajo y conocer aspectos básicos como:
+* Uso del Mouse
+* Manejo de ventanas (abrir, cerrar, minimizar, moverlas con el mouse, etc.)
+* Uso de campos de datos
