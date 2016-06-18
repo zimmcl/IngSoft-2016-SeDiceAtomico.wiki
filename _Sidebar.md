@@ -22,6 +22,7 @@
 * [[Introducción PA]]
 * [[Objetivos y limitaciones]]
 * [[Representación de la arquitectura]]
+ * [[Diagramas de Secuencia]]
 * [[Descomposición vista arquitectónica]]
 * [[Tamaño y desempeño]]
 * [[Calidad]]
