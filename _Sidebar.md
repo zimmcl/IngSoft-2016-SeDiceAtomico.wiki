@@ -30,8 +30,9 @@
 **Pruebas de Software**
 
 * [[Prueba Unitaria]]
-* [[Prueba de componentes]]
 * [[Prueba de sistema]]
+* [[Prueba Beta]]
+* [[Prueba de componentes]]
 * [[Prueba de escenario]]
 * [[Prueba no funcional]]
 * [[Reportes del sistema]]
