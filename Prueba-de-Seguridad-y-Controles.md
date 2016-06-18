@@ -7,3 +7,11 @@ Verificar que un actor solo pueda acceder a las funciones y datos que su usuario
 <H4>Descripción de la Prueba</H4>
 Las pruebas de seguridad de la aplicación garantizan que, con base en la seguridad deseada, los usuarios están restringidos a funciones específicas o su acceso está limitado únicamente a los datos que está autorizado a acceder. 
 El objetivo de esta prueba es evaluar el funcionamiento correcto de los controles de seguridad del sistema para asegurar la integridad de los datos.
+
+--
+<H4>Técnica y criterio de completitud</H4>
+Funciones / Seguridad de Datos: Identificar cada tipo de usuario y las funciones y datos a los que se debe autorizar.
+ * Crear pruebas para cada tipo de usuario y verificar cada permiso, creando transacciones específicas para cada tipo de usuario.
+ * Para cada tipo de usuario conocido, las funciones, datos apropiados y todas las transacciones funcionan como se esperaba.
+
+---
