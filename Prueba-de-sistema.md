@@ -10,9 +10,8 @@ Asegurar la apropiada navegación dentro del sistema, ingreso de datos, procesam
 Las pruebas de Sistema que asegurarán que la aplicación alcance sus objetivos de negocio son:
 
  * [Prueba de Usabilidad](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-de-Usabilidad)
- * [Prueba de Performance]()
  * [Prueba de Documentación y Procedimientos](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-de-Documentaci%C3%B3n-y-Procedimientos)
- * [Prueba de Seguridad y Controles]()
+ * [Prueba de Seguridad y Controles](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-de-Seguridad-y-Controles)
 
 --
 <H4>Técnica y criterio de completitud</H4>
@@ -23,4 +22,4 @@ Ejecutar cada caso de uso, flujo básico o función utilizando datos válidos e 
  * Todas las pruebas planeadas han sido ejecutadas.
  * Todos los defectos que se identificaron han sido tenidos en cuenta.
 
---
+---
