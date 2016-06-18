@@ -29,7 +29,7 @@
 
 **Pruebas de Software**
 
-* [[Prueba de unidad]]
+* [[Prueba Unitaria]]
 * [[Prueba de componentes]]
 * [[Prueba de sistema]]
 * [[Prueba de escenario]]
