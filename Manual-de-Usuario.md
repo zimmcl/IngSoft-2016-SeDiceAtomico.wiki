@@ -22,7 +22,7 @@
 <p alig=justify>Los autores nos hemos basado en la revisión de la evidencia científica actualizada, seleccionando los programas de ejercicios que se han mostrado más eficaces. Se incluye, además, una amplia variedad de "SKIN" que dan la opción de modificar los programas.</p>  
 
 
---
+---
 
 <a name="2"></a>
 <H3>Conceptos importantes</H3>
@@ -49,19 +49,32 @@ Para comenzar a utilizar la aplicación, usted dispone de tres opciones:
 --
 <H4>Funcionalidades principales del sistema</H4>
 El sistema SCC presenta las siguientes funcionalidades principales:
- 1. HeartModel: permite al usuario habilitar la vista Heart Model en el panel derecho.
- 2. BeatModel: permite al usuario habilitar la vista Beat Model en el panel derecho.
- 3. SccModel: permite al usuario habilitar la vista Scc Model en el panel derecho.
- 4. MultiplesView: permite al usuario habilitar la vista Multiples Vistas en el panel derecho.
- 5. Skin: pertmite al usuario cambiar la animación y el comportamiento del modelo Scc.
- 6. On: inicia el funcionamiento del modelo.
- 7. Off: finaliza el funcionamiento del modelo.
- 8. Disminuir: disminuye la velocidad que adquiere el modelo.
- 9. Pausar: pausa el funcionamiento del modelo.
- 10. Aumentar: aumenta la velocidad que adquiere el modelo.
- 11. Set velocidad: cambia en X veces la velocidad del modelo.
- 12. Set barra de progreso: cambia a X metros la capacidad de la barra de progreso. 
+ 1. <b>HeartModel</b>: permite al usuario habilitar la vista Heart Model en el panel derecho.
+ 2. <b>BeatModel</b>: permite al usuario habilitar la vista Beat Model en el panel derecho.
+ 3. <b>SccModel</b>: permite al usuario habilitar la vista Scc Model en el panel derecho.
+ 4. <b>MultiplesView</b>: permite al usuario habilitar la vista Multiples Vistas en el panel derecho.
+ 5. <b>CintaMatrix Skin</b>: pertmite al usuario cambiar la animación y el comportamiento del modelo Scc.
+ 6. <b>On</b>: inicia el funcionamiento del modelo.
+ 7. <b>Off</b>: finaliza el funcionamiento del modelo.
+ 8. <b>Disminuir</b>: disminuye la velocidad que adquiere el modelo.
+ 9. <b>Pausar</b>: pausa el funcionamiento del modelo.
+ 10. <b>Aumentar</b>: aumenta la velocidad que adquiere el modelo.
+ 11. <b>Set velocidad</b>: cambia en X veces la velocidad del modelo.
+ 12. <b>Set barra de progreso</b>: cambia a X metros la capacidad de la barra de progreso. 
 <p align="center">
 <img src="https://s32.postimg.org/djk03yiad/Uso_Modelos.png" width="250" height="425"</p>
 
 <H4>Funcionalidades secundarias del sistema</H4>
+ * <b>Música</b>:
+  + <b>Encendar</b>: enciende la música.
+  + <b>Pausar</b>: pausa la música.
+  + <b>Apagar</b>: apaga la música.
+ * <b>Ayuda</b>:
+  + <b>Contenido de ayuda</b>: permite al usuario acceder a información de ayuda del producto.
+  + <b>Visitar sitio Web</b>: direccionamiento al sitio del producto.
+  + <b>Licencia Pública General GNU</b>: términos de licenciamiento del producto.
+  + <b>Acerca de</b>: información general.
+
+---
+<a name="3"></a>
+<H3>Guía de uso</H3>
