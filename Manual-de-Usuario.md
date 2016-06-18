@@ -49,18 +49,19 @@ Para comenzar a utilizar la aplicación, usted dispone de tres opciones:
 --
 <H4>Funcionalidades principales del sistema</H4>
 El sistema SCC presenta las siguientes funcionalidades principales:
- 1. HeartModel
- 2. BeatModel
- 3. BeatModel
- 4. MultiplesView
- 5. Skin
- 6. On
- 7. Off
- 8. Disminuir
- 9. Pausar
- 10. Aumentar
- 11. Set velocidad
- 12. Set barra de progreso
-
+ 1. HeartModel: permite al usuario habilitar la vista Heart Model en el panel derecho.
+ 2. BeatModel: permite al usuario habilitar la vista Beat Model en el panel derecho.
+ 3. SccModel: permite al usuario habilitar la vista Scc Model en el panel derecho.
+ 4. MultiplesView: permite al usuario habilitar la vista Multiples Vistas en el panel derecho.
+ 5. Skin: pertmite al usuario cambiar la animación y el comportamiento del modelo Scc.
+ 6. On: inicia el funcionamiento del modelo.
+ 7. Off: finaliza el funcionamiento del modelo.
+ 8. Disminuir: disminuye la velocidad que adquiere el modelo.
+ 9. Pausar: pausa el funcionamiento del modelo.
+ 10. Aumentar: aumenta la velocidad que adquiere el modelo.
+ 11. Set velocidad: cambia en X veces la velocidad del modelo.
+ 12. Set barra de progreso: cambia a X metros la capacidad de la barra de progreso. 
+<p align="center">
+<img src="https://s32.postimg.org/djk03yiad/Uso_Modelos.png" width="300" height="700"</p>
 
 <H4>Funcionalidades secundarias del sistema</H4>
