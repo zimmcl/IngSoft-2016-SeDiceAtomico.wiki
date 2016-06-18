@@ -9,11 +9,10 @@ Asegurar la apropiada navegación dentro del sistema, ingreso de datos, procesam
 
 Las pruebas de Sistema que asegurarán que la aplicación alcance sus objetivos de negocio son:
 
- * Prueba funcionalidad
- * Prueba de Usabilidad
- * Prueba de Performance
- * Prueba de Documentación y Procedimientos
- * Prueba de Seguridad y Controles
+ * [Prueba de Usabilidad]()
+ * [Prueba de Performance]()
+ * [Prueba de Documentación y Procedimientos]()
+ * [Prueba de Seguridad y Controles]()
 
 --
 <H4>Técnica y criterio de completitud</H4>
