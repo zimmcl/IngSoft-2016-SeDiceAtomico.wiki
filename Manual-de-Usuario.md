@@ -21,9 +21,6 @@
 <p align=justify>La aplicación proporciona como complemento, la visualización en simultáneo de modelos base del sistema.</p>
 <p alig=justify>Los autores nos hemos basado en la revisión de la evidencia científica actualizada, seleccionando los programas de ejercicios que se han mostrado más eficaces. Se incluye, además, una amplia variedad de "SKIN" que dan la opción de modificar los programas.</p>  
 
-<H5 align=center>Resumen funcionalidad del sistema</H5>
-<p align="center">
-<img src="https://s31.postimg.org/v55rrmiob/Funcionalidades.png" width="750" height="300"</p>
 
 --
 
