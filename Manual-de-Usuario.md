@@ -45,3 +45,15 @@ Para comenzar a utilizar la aplicación, usted dispone de tres opciones:
 <p align="center">
 <img src="https://s32.postimg.org/t6bhsbs2d/Nueva_Persona.png" width="400" height="250"</p>
  * Hacer uso de la opción <b>`CARGAR`</b> si ya dispone de un usuario, marcada con un rectángulo de color azul en la esquina superior izquierda, donde le permitirá mediante una interfaz cargar el archivo de usuario previamente generado. Finalizada la carga del usuario, quedará habilitada la opción <b>`INICIAR`.</b>
+
+--
+<H4>Funcionalidades principales del sistema</H4>
+El sistema SCC presenta las siguientes funcionalidades principales:
+ 1. HeartModel
+ 2. BeatModel
+ 3. BeatModel
+ 4. MultiplesView
+ 5. Skin
+
+
+<H4>Funcionalidades secundarias del sistema</H4>
