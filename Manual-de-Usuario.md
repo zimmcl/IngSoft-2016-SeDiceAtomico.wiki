@@ -62,6 +62,6 @@ El sistema SCC presenta las siguientes funcionalidades principales:
  11. Set velocidad: cambia en X veces la velocidad del modelo.
  12. Set barra de progreso: cambia a X metros la capacidad de la barra de progreso. 
 <p align="center">
-<img src="https://s32.postimg.org/djk03yiad/Uso_Modelos.png" width="300" height="700"</p>
+<img src="https://s32.postimg.org/djk03yiad/Uso_Modelos.png" width="250" height="425"</p>
 
 <H4>Funcionalidades secundarias del sistema</H4>
