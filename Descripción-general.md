@@ -37,8 +37,7 @@ El sistema SCC tendrá un único tipo de usuario **_Persona_**, que será admini
 <a name="4"></a>
 <H4>Restricciones</H4>
  * <H5>Políticas reguladoras</H5>
-La aplicación se desarrollará mediante licencia de software propietario, por lo tanto se deberá pagar por el uso de SCC.
-No está permitido la modificación, desensamblado, copiado o distribución fuera de la órbita de la empresa propietaria.
+La aplicación se desarrollará mediante licencia de software libre , siendo además gratuita y permitiendo su uso, copia, distribución y modificación libremente. 
  * <H5>Limitaciones de software</H5>
 Para ejecutar esta aplicación será necesario contar con [Java](https://www.java.com/es/download/) en su ordenador.
  * <H5>Limitaciones de hardware</H5>
