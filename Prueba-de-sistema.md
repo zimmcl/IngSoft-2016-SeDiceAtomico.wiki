@@ -11,7 +11,7 @@ Las pruebas de Sistema que asegurarán que la aplicación alcance sus objetivos 
 
  * [Prueba de Usabilidad](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-de-Usabilidad)
  * [Prueba de Performance]()
- * [Prueba de Documentación y Procedimientos]()
+ * [Prueba de Documentación y Procedimientos](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-de-Documentaci%C3%B3n-y-Procedimientos)
  * [Prueba de Seguridad y Controles]()
 
 --
