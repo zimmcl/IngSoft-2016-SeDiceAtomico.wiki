@@ -9,7 +9,7 @@ Evaluar la exactitud y claridad de la documentación del usuario y para determin
 
 --
 <H4>Técnica y criterio de completitud</H4>
- *Revisar la documentación del proyecto contra las funcionalidades del sistema y su configuración física.
+ * Revisar la documentación del proyecto contra las funcionalidades del sistema y su configuración física.
  * Todas las pruebas planeadas han sido ejecutadas.
  * Todos los defectos que se identificaron han sido tenidos en cuenta.
 
