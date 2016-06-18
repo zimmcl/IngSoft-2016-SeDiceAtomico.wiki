@@ -54,6 +54,13 @@ El sistema SCC presenta las siguientes funcionalidades principales:
  3. BeatModel
  4. MultiplesView
  5. Skin
+ 6. On
+ 7. Off
+ 8. Disminuir
+ 9. Pausar
+ 10. Aumentar
+ 11. Set velocidad
+ 12. Set barra de progreso
 
 
 <H4>Funcionalidades secundarias del sistema</H4>
