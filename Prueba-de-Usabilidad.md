@@ -1,4 +1,4 @@
-<H4 align=center>PRUEBA DE USABILIDAD</H4>
+<H2 align=center>PRUEBA DE USABILIDAD</H2>
 
 <H4>Objetivo de la Prueba</H4>
 Determinar la usabilidad del sistema.
