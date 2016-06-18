@@ -78,3 +78,18 @@ El sistema SCC presenta las siguientes funcionalidades principales:
 ---
 <a name="3"></a>
 <H3>Guía de uso</H3>
+
+<p align="center">
+<img src="https://s32.postimg.org/f4c9pggnp/Guia_Uso.png" width="850" height="500"</p>
+
+A partir de la imagen anterior lo guiaremos al punto de que explote al máximo la aplicación:
+ 1. Seleccione <b>`INICIO`</b>, cree <b>`NUEVA PERSONA`</b> ó cargue <b>`CARGAR`</b> un usuario. Más información [Conceptos importantes.](#2)
+ 2. Seleccione <b>`INICIAR`</b> para preparar al sistema con sus datos personales.
+ 3. Elija un modelo de entrenamiento acorde a sus necesidades en <b>`CINTAMATRIX SKIN`</b>. Modelo usado en la imagen precedente <b>`GHOSTBUSTERS SKIN`</b>.
+ 4. Interactue con los controles para dar rienda suelta a la actividad física simulada.
+ 5. Verifique el estado de su actividad física.
+ 6. Seleccione entre 3 modelos alternativos al sistema.
+ 7. Visualice el comportamiento del modelo seleccionado en el panel derecho de la interfaz.
+ 8. Mientras se ejercita, aproveche y ponga <b>`MÚSICA`</b> para hacer más placentera la actividad física; y si aún le quedan preguntas visite nuestra sección de <b>`AYUDA`</b> 
+
+---
