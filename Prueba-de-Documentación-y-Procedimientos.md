@@ -1,4 +1,4 @@
-</H2 align=center>PRUEBA DE DOCUMENTACIÓN Y PROCEDIMIENTOS</H2>
+<H2 align=center>PRUEBA DE DOCUMENTACIÓN Y PROCEDIMIENTOS</H2>
 
 <H4>Objetivo de la Prueba</H4>
 Evaluar la documentación del usuario
