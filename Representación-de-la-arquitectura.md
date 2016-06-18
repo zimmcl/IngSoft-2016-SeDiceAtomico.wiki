@@ -51,7 +51,7 @@ En el proyecto la Vista implementará el patrón de diseño **Composite**, el Co
 <p align=justify>SCC sigue el Rational Unified Process (RUP), cuyo objetivo es permitir la producción de software de alta calidad que satisfaga las necesidades del usuario final dentro del tiempo establecido. El RUP es un proceso iterativo dividido en cuatro fases: <b>inicio</b> (establecimiento y modelado del proyecto y de los requisitos), <b>elaboración</b> (establecimiento del plan del proyecto y la arquitectura del sistema), la <b>construcción</b> (la implementación del sistema), y la <b>transición</b> (garantizar que se tiene un producto preparado para su entrega a la comunidad).
 </p>
 
-{AGREGAR IMAGEN}
+[DiagramaRUP](https://s32.postimg.org/j0r0h39dh/RUPDiagrama.png)
 
 Durante la <b>fase inicial</b>,se definirán el modelo de negocio, [documento de visión](), [especificación de requerimientos](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Definici%C3%B3n-Requerimientos-del-Sistema) y [diagrama de requerimientos](). Además se incluyen los criterios necesarios para el buen desarrollo del sistema, una estimación de los recursos necesarios para completar el sistema, y ​​un calendario de los principales hitos. El [documento de visión]() define el alcance y el objetivo de alto nivel del proyecto ayudando a establecer expectativas, reducir riesgo e identificar principales grupos de interés del proyecto.
 
