@@ -31,10 +31,14 @@
 
 * [[Prueba Unitaria]]
 * [[Prueba de sistema]]
+ + [[Prueba de Usabilidad]]
+ + [[Prueba de Performance]]
+ + [[Prueba de Documentación y Procedimientos]]
+ + [[Prueba de Seguridad y Controles]]
 * [[Prueba Beta]]
-* [[Prueba de componentes]]
-* [[Prueba de escenario]]
-* [[Prueba no funcional]]
+* [[Prueba de Aceptación]]
+* [[Prueba de Instalación y Configuración]]
+* [[Prueba funcional]]
 * [[Reportes del sistema]]
 
 **Release**
