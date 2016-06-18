@@ -12,7 +12,7 @@
 
 <H5 align=center>Pruebas de Software</H5>
 
-| [[Prueba de unidad]] | [[Prueba de componentes]] | [[Prueba de sistema]] | [[Prueba de escenario]] |[[Prueba no funcional]]
+| [[Prueba Unitaria]] | [[Prueba de componentes]] | [[Prueba de sistema]] | [[Prueba de escenario]] |[[Prueba no funcional]]
 
 <H5 align=center>Release</H5>
 
