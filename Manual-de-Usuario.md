@@ -31,11 +31,20 @@
 <H3>Conceptos importantes</H3>
 <H4>Ingreso a la aplicación</H4>
 <p align=justify>Desde el directorio donde la aplicación se encuentra alocada, realice doble clic sobre el icono nombrado <b>CintaMatrix300.jar</b>. Una vez hecha la acción se inicia la aplicación.
-A continuación se presenta la pantalla de activación de la aplicación:
-{IMAGEN}
+A continuación se presenta la pantalla inicial de la aplicación:
+<p align="center">
+<img src="https://s31.postimg.org/9q9ssxiez/Acceso_Aplicacion.png" width="750" height="400"</p>
 
 <H5>Importante</H5>
 Esta aplicación ha sido desarrollada para trabajar bajo ambiente Windows, por lo cual los usuarios del sistema deben estar familiarizados con este ambiente de trabajo y conocer aspectos básicos como:
 * Uso del Mouse
 * Manejo de ventanas (abrir, cerrar, minimizar, moverlas con el mouse, etc.)
 * Uso de campos de datos
+
+
+Para comenzar a utilizar la aplicación, usted dispone de tres opciones:
+ * Hacer uso de la opción de <b>`USUARIO ANÓNIMO`</b> marcada con un rectángulo de color verde, dando inicio a una muestra del funcionamiento del sistema.
+ * Hacer uso de la opción <b>`NUEVA PERSONA`</b> marcada con un rectángulo de color rojo en la esquina superior izquierda, donde se le pedirá que ingrese sus datos personales y posteriormente la ubicación de donde se guardará el archivo. Finalizada la creación del usuario, quedará habilitada la opción <b>`INICIAR`.</b>
+<p align="center">
+<img src="https://s32.postimg.org/t6bhsbs2d/Nueva_Persona.png" width="400" height="250"</p>
+ * Hacer uso de la opción <b>`CARGAR`</b> si ya dispone de un usuario, marcada con un rectángulo de color azul en la esquina superior izquierda, donde le permitirá mediante una interfaz cargar el archivo de usuario previamente generado. Finalizada la carga del usuario, quedará habilitada la opción <b>`INICIAR`.</b>
