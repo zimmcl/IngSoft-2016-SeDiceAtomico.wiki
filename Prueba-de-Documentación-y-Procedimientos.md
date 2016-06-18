@@ -4,7 +4,7 @@
 Evaluar la documentación del usuario
 
 --
-</H4>Descripción de la Prueba</H4>
+<H4>Descripción de la Prueba</H4>
 Evaluar la exactitud y claridad de la documentación del usuario y para determinar si el manual de procedimientos trabajará correctamente como una parte integral del sistema.
 
 --
