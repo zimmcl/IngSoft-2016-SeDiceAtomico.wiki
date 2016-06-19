@@ -47,7 +47,10 @@ CintaMatrix 300 1.0.0 requiere:
 
 --
 <H4>Información de instalación</H4>
-Acceda al manual de usuario desde [aquí](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Manual-de-Usuario)
+ 1. Descargue la aplicación desde [aquí](https://mega.nz/#!otxRmb5L!UynvYq826hcMHkgh3b0c9jgDt4_CjED39Q9nX9UxMYA), ó desde nuestra [Web](http://zimmcl.github.io/IngSoft-2016-SeDiceAtomico/).
+ 2. Ejecútela con doble clic ó botón derecho sobre el ejecutable y opción abrir.
+
+Para más información acceda al manual de usuario desde [aquí](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Manual-de-Usuario).
 
 --
 <H4>Errores corregidos</H4>
