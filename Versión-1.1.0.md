@@ -47,7 +47,7 @@ CintaMatrix 300 1.0.0 requiere:
 
 --
 <H4>Información de instalación</H4>
-Acceda al manual de usuario desde [aquí]()
+Acceda al manual de usuario desde [aquí](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Manual-de-Usuario)
 
 --
 <H4>Errores corregidos</H4>
