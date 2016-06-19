@@ -23,3 +23,4 @@
 | 1.1.0  | 10/06/2016  | Agregado Documento diseño de arquitectura   |
 | 1.2.0 | 11/06/2016  | Agregado Documento de requerimientos |
 | 1.3.0 | 17/06/2016  | Agregado Manual de usuario |
+| 1.4.0 | 19/06/2016  | Agregado Release Notes |
