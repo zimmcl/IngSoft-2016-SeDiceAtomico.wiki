@@ -13,6 +13,7 @@ Por favor revise estas notas de la versión para conocer lo que ofrecemos, así 
  * Interfaz de usuario más simple e integral.
  * Posibilidad de elegir donde guardar el archivo de usuario.
  * Visor de modelos integrados a la interfaz.
+ * Porcentaje en barra de progreso.
  * Opción de `NUEVA PERSONA` en menú `INICIO`.
  * Menú `MODELOS` integrando selección de modelos a ejecutar y elección de Skin.
  * Menú `MÚSICA` integrando opciones de encendido, pausado y apagado.
