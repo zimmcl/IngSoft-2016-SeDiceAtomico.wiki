@@ -48,7 +48,7 @@ Ejemplo:
 ####Herramienta de Control de Versión
 | Campo    |           Valor                                     |
 | -------- | --------------------------------------------------- |
-|Dirección | https://github.com/zimmcl/Grupo-Se_dice_atomico.git |
+|Dirección |https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico |
 
 ---
 ###Gestión de ramas y políticas de fusión
