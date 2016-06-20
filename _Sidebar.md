@@ -23,8 +23,7 @@
 * [[Objetivos y limitaciones]]
 * [[Representación de la arquitectura]]
  * [[Diagramas de Secuencia]]
-* [[Tamaño y desempeño]]
-* [[Calidad]]
+* [[Tamaño, Desempeño y Calidad]]
 
 **Pruebas de Software**
 
