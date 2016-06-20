@@ -109,3 +109,5 @@ Se continúa este proceso hasta que se hayan satisfecho todos los requerimientos
 <a name="D3"></a>
 <H5>Diagrama de Paquetes</H5>
 ![Paquetes](http://s33.postimg.org/53f71vs73/SCC_UML_M_Diagrama_Paquetes_1_0_0.jpg)
+
+---
