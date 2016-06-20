@@ -24,11 +24,11 @@ Se ejecuta cada caso de uso, flujo de caso de uso, o función, usando datos vál
 <H4>Plan de pruebas de requisitos</H4>
 A continuacion, se nombran que requerimientos funcionales seran sometidos a pruebas, y cual sera el plan para probar dichos requisitos:
 
-* Permite a los usuarios del sistema acceder a ella: 
+* <i>Permite a los usuarios del sistema acceder a ella</i>: 
 	1. Se hace doble click o boton derecho y selecciona "abrir" sobre el archivo ejecutable.
 	2. Se comprueba que se abra la vista principal.
 
-* Permite al usuario darse de alta en el sistema:
+* <i>Permite al usuario darse de alta en el sistema</i>:
 	1. Se abre la aplicacion.
 	2. Se selecciona "Inicio->Nueva Persona".
 	3. Se introducen los datos correspondientes a los campos nombre, edad y peso. Luego se presiona aceptar.
@@ -37,20 +37,20 @@ A continuacion, se nombran que requerimientos funcionales seran sometidos a prue
 	6. Se selecciona el archivo guardado previamente.
 	7. Por ultimo, se hace click sobre el boton azul "iniciar" de la interfaz, y se comprueba que los datos mostrados  en los campos usuario, nombre y edad correspondan con los ingresados anteriormente.
 
-* Permite al usuario iniciar la cinta de correr:
+* <i>Permite al usuario iniciar la cinta de correr</i>:
 	1. Se carga un usuario creado previamente.
 	2. Se presiona el boton azul "Iniciar".
 	3. Paso seguido, se presiona el boton "on" de la ventana "Visualizacion".
 	4. La animacion debe empezar a correr.
 
-* Permite al usuario cerrar la aplicación:
+* <i>Permite al usuario cerrar la aplicación</i>:
 	1. Se abre la aplicacion.
 	2. Se oprime el boton "salir" estandar en la ventana principal.
 	3. Abrir el administrador de tareas en Windows.
 	4. En la pestaña "procesos", verificar que no se encuentre el proceso "javaw.exe".
 	5. Se repite la misma prueba, pero cerrandose la aplicacion dede "Inicio->Salir".
 
-* Permite al usuario ver la velocidad actual:
+* <i>Permite al usuario ver la velocidad actual</i>:
 	1. Se inicia la aplicacion.
 	2. Se carga un usuario creado previamente.
 	3. Se da inicio apretando el boton "Iniciar".
@@ -59,6 +59,6 @@ A continuacion, se nombran que requerimientos funcionales seran sometidos a prue
 	6. Se ingresa el valor "100" en el cuadro correspondiente al seteo de velocidad.
 	7. Se verifica que la velocidad que ahora alcanza sea de 100mtr/min.
 
---
+---
 
 
