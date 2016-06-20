@@ -37,20 +37,20 @@ A continuacion, se nombran que requerimientos funcionales seran sometidos a prue
 	-Se selecciona el archivo guardado previamente.
 	-Por ultimo, se hace click sobre el boton azul "iniciar" de la interfaz, y se comprueba que los datos mostrados en   los campos usuario, nombre y edad correspondan con los ingresados anteriormente.
 
-*Permite al usuario iniciar la cinta de correr:
+* Permite al usuario iniciar la cinta de correr:
 	-Se carga un usuario creado previamente.
 	-Se presiona el boton azul "Iniciar".
 	-Paso seguido, se presiona el boton "on" de la ventana "Visualizacion".
 	-La animacion debe empezar a correr.
 
-*Permite al usuario cerrar la aplicación:
+* Permite al usuario cerrar la aplicación:
 	-Se abre la aplicacion.
 	-Se oprime el boton "salir" estandar en la ventana principal.
 	-Abrir el administrador de tareas en Windows.
 	-En la pestaña "procesos", verificar que no se encuentre el proceso "javaw.exe".
 	-Se repite la misma prueba, pero cerrandose la aplicacion dede "Inicio->Salir".
 
-*Permite al usuario ver la velocidad actual:
+* Permite al usuario ver la velocidad actual:
 	-Se inicia la aplicacion.
 	-Se carga un usuario creado previamente.
 	-Se da inicio apretando el boton "Iniciar".
