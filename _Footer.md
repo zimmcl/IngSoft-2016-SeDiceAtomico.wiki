@@ -8,11 +8,11 @@
 | [[Introducción RQ]] | [[Descripción general]] | [[Definición Requerimientos del Sistema]] |
 
 <H5 align=center>Plan diseño de Arquitectura</H5>
-| [[Introducción PA]] | [[Objetivos y limitaciones]] | [[Representación de la arquitectura]] | [[Descomposición vista arquitectónica]] | [[Tamaño y desempeño]] | [[Calidad]] |
+| [[Introducción PA]] | [[Objetivos y limitaciones]] | [[Representación de la arquitectura]] | [[Tamaño y desempeño]] | [[Calidad]] |
 
 <H5 align=center>Pruebas de Software</H5>
 
-| [[Prueba Unitaria]] | [[Prueba de componentes]] | [[Prueba de sistema]] | [[Prueba de escenario]] |[[Prueba no funcional]]
+| [[Prueba Unitaria]] | [[Prueba de Usabilidad]] | [[Prueba de Documentación y Procedimientos]] | [[Prueba de Seguridad y Controles]] |[[Prueba Beta]] | [[Prueba de Instalación y Configuración]] | [[Prueba Funcional]] | [[Reportes de sistema]] |
 
 <H5 align=center>Release</H5>
 
