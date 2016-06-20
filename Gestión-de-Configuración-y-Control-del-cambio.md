@@ -96,3 +96,5 @@ El control de cambios se lleva a cabo de la siguiente manera:
 ### Mapa del proceso de solicitud de cambio
 
 ![Mapa CCB](http://s18.postimg.org/dxsmwhzg9/CCB.png)
+
+---
