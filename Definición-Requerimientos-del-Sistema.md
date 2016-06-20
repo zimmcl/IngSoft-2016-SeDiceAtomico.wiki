@@ -57,6 +57,7 @@ En la siguiente tabla se muestra la lista de requerimientos no funcionales que c
 
 En esta sección se presenta la matriz de rastreabilidad de requerimientos y la matriz de trazabilidad de requisitos con casos de usos.
 Debido al tamaño de las mismas, y al hecho de que a medida que el proyecto avanza el proyecto pueden sufrir modificaciones (como ser: requerimientos que cambian de estado, aparecen nuevas versiones de requisitos, etc), las matrices se encuentran en el siguiente documento online:
+
 [matriz de trazabilidad](https://docs.google.com/spreadsheets/d/1GRN4i4Lqr70bGlzy9i2Y3qCrhR-DygccMF3qnDtPUmU/edit?usp=sharing)  
 El documento presenta las siguentes secciones, separadas en pestañas:
 * Matriz de requerimientos: Esta es la matriz de rastreabilidad de requerimientos. Aqui se detallan los requerimientos del
