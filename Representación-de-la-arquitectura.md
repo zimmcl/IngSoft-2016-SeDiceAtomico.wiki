@@ -14,7 +14,8 @@ Modelar, implementar y documentar un sistema requiere que el sistema se ve desde
 
 1. **Escenario**: describir secuencias de interacciones entre objetos, y entre procesos. El diagrama UML a utilizar es:
  * [Casos de uso](#C1) 
-2. **_Vista lógica_**: enfocada en la descripción de la estructura y funcionalidad del sistema. Los diagramas UML que se utilizan son: 
+2. **_Vista lógica_**: enfocada en la descripción de la estructura y funcionalidad del sistema. Los diagramas UML que se utilizan son:
+ * [Diagrama de paquetes arquitectónicos](#D0) 
  * [Diagrama de Clase](#D1)
  * [Diagrama de Secuencia](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Diagramas-de-Secuencia)
 3. **_Vista de desarrollo_**: enfocada en la administración de los artefactos de software. Los diagramas UML que se utilizan son:
@@ -46,6 +47,14 @@ Modelar, implementar y documentar un sistema requiere que el sistema se ve desde
 
 --
 <H4>Vista lógica</H4>
+<a name="D0"></a>
+<H5>Diagrama de paquetes arquitectónicos</H5>
+![](https://s31.postimg.org/n4mxci1kr/Diagrama_Paquete_Arquitectonico.png)
+* _Vista_: Los usuario accederán al sistema mediante una ejecutable .jar, desde allí podrán ejecutar las opciones disponibles en la aplicación.
+* _Modelos_: Representa la lógica de la aplicación individualizada para cada modelo en particular.
+* _Datos_: Se almacenan en el equipo del usuario.
+
+--
 <a name="D1"></a>
 <H5>Diagrama de clases</H5>
 ![Clases](http://s33.postimg.org/4gk5fgcu7/Diagrama_de_Secuencia_Listo.png)
