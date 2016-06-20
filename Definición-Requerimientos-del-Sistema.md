@@ -62,10 +62,10 @@ El documento presenta las siguentes secciones, separadas en pestañas:
 * Matriz de requerimientos: Esta es la matriz de rastreabilidad de requerimientos. Aqui se detallan los requerimientos del
                             sistema, se les asigna un código, y se detalla informacion como ser estado, prioridad,
                             versión, etc
-*Instrucciones: Se muestran las instrucciones de llenado para la matriz de requeriminetos.
-*Matriz de requeriminetos y casos de uso: Aqui se encuentra la matriz de trazabilidad entre casos de uso y requeriminetos.
+* Instrucciones: Se muestran las instrucciones de llenado para la matriz de requeriminetos.
+* Matriz de requeriminetos y casos de uso: Aqui se encuentra la matriz de trazabilidad entre casos de uso y requerimientos    
                                           Tanto los requerimientos como los casos de uso se identifican por un código 
                                           asignado a cada uno.
-*Casos de uso: Sección donde se especifican los casos de uso, y sus códigos de identificación asignados.
+* Casos de uso: Sección donde se especifican los casos de uso, y sus códigos de identificación asignados.
 
 
