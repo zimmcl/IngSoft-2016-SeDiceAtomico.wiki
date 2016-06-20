@@ -24,3 +24,5 @@
 | 1.2.0 | 11/06/2016  | Agregado Documento de requerimientos |
 | 1.3.0 | 17/06/2016  | Agregado Manual de usuario |
 | 1.4.0 | 19/06/2016  | Agregado Release Notes |
+| 1.5.0 | 19/06/2016  | Agregado Documentación de Pruebas |
+| 1.5.1 | 19/06/2016  | Modificación de disposición de elementos en [[Representación de la arquitectura]] |
