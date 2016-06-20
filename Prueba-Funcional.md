@@ -20,4 +20,5 @@ Se ejecuta cada caso de uso, flujo de caso de uso, o función, usando datos vál
 * Que se aplique apropiadamente cada regla de negocio.
 
 --
-<H4>Mapa de trazabilidad</H4>
+<H4>Matriz de trazabilidad</H4>
+[Matriz](https://docs.google.com/spreadsheets/d/1GRN4i4Lqr70bGlzy9i2Y3qCrhR-DygccMF3qnDtPUmU/edit#gid=0)
