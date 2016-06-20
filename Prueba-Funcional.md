@@ -5,7 +5,7 @@ Se asegura la cumplimentación de los requisitos funcionales, incluyendo la nave
 
 --
 <H4>Descripción de la Prueba</H4>
-Deben enfocarse en los requisitos funcionales, las pruebas pueden estar basadas directamente en los Casos de Uso. Las metas de estas pruebas son:
+Deben enfocarse en los requisitos funcionales de mayor prioridad (Se los pueden encontrar [aqui](https://docs.google.com/spreadsheets/d/1GRN4i4Lqr70bGlzy9i2Y3qCrhR-DygccMF3qnDtPUmU/edit#gid=0)). Las pruebas pueden estar basadas directamente en los Casos de Uso. Las metas de estas pruebas son:
  * Verificar la apropiada aceptación de datos,
  * Verificar el procesamiento y la implementación adecuada de las reglas del negocio (funcionamiento del modelo).
 
@@ -60,5 +60,5 @@ A continuacion, se nombran que requerimientos funcionales seran sometidos a prue
 	7. Se verifica que la velocidad que ahora alcanza sea de 100mtr/min.
 
 --
-<H4>Matriz de trazabilidad</H4>
-[Matriz](https://docs.google.com/spreadsheets/d/1GRN4i4Lqr70bGlzy9i2Y3qCrhR-DygccMF3qnDtPUmU/edit#gid=0)
+
+
