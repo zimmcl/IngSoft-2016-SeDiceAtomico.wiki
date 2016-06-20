@@ -28,7 +28,7 @@ Modelar, implementar y documentar un sistema requiere que el sistema se ve desde
 
 ![Arquitectura](http://s33.postimg.org/a6rwgq2rj/4_1_Arquitectura.png)
 
---
+---
 
 <a name"C1"></a>
 <H4>Escenario - Vista de Casos de Uso</H4>
@@ -69,6 +69,8 @@ Modelar, implementar y documentar un sistema requiere que el sistema se ve desde
 El patrón de diseño utilizado para crear el SCC es el patrón de diseño MVC (Modelo Vista Controlador). El patrón de diseño MVC separa claramente el comportamiento, la presentación y el control de la aplicación. La modularidad de este patrón de diseño permite una fácil reutilización de código, un control más centralizado, errores más fáciles de localizar y código más fácil de modificar.
 
 En el proyecto la Vista implementará el patrón de diseño **Composite**, el Controlador el patrón **Strategy** y el Modelo hará uso del patrón **Observer**
+
+![](https://s32.postimg.org/wm4chkod1/Diagrama_MVC.png)
  
 --
 <a name="3"></a>
@@ -78,7 +80,7 @@ En el proyecto la Vista implementará el patrón de diseño **Composite**, el Co
 
 ![DiagramaRUP](https://s32.postimg.org/j0r0h39dh/RUPDiagrama.png)
 
-Durante la <b>fase inicial</b>,se definirán el modelo de negocio, [documento de visión](), [especificación de requerimientos](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Definici%C3%B3n-Requerimientos-del-Sistema) y [diagrama de requerimientos](). Además se incluyen los criterios necesarios para el buen desarrollo del sistema, una estimación de los recursos necesarios para completar el sistema, y ​​un calendario de los principales hitos. El [documento de visión]() define el alcance y el objetivo de alto nivel del proyecto ayudando a establecer expectativas, reducir riesgo e identificar principales grupos de interés del proyecto.
+Durante la <b>fase inicial</b>,se definirán el modelo de negocio, [[documento de visión]], [especificación de requerimientos](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Definici%C3%B3n-Requerimientos-del-Sistema) y [diagrama de requerimientos](). Además se incluyen los criterios necesarios para el buen desarrollo del sistema, una estimación de los recursos necesarios para completar el sistema, y ​​un calendario de los principales hitos. El [documento de visión]() define el alcance y el objetivo de alto nivel del proyecto ayudando a establecer expectativas, reducir riesgo e identificar principales grupos de interés del proyecto.
 
 Durante la <b>fase de elaboración</b>, se seleccionan los [caso de uso]() que permiten definir la arquitectura base del sistema. Se trabaja con [diagrama de clase]() y [diagrama de secuencia]().
 
