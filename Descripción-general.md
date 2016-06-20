@@ -26,7 +26,7 @@ El sistema SCC permitirá realizar las siguientes funciones:
 
 
 ##### Diagrama de Casos de Uso
-![](http://i65.tinypic.com/1jvxgi.jpg)
+![](https://s32.postimg.org/ock7kjaet/Diagrama_De_Casos_Uso.png)
 
 --
 <a name="3"></a>
