@@ -3,7 +3,7 @@
 <H4>Observaciones generales</H4>
 CintaMatrix 300 1.1.0 es una release Candidate.
 
-Puede descargar CintaMatrix 300 1.1.0 [aquí](https://mega.nz/#!otxRmb5L!UynvYq826hcMHkgh3b0c9jgDt4_CjED39Q9nX9UxMYA), ó desde nuestra [Web](http://zimmcl.github.io/IngSoft-2016-SeDiceAtomico/).
+Puede descargar CintaMatrix 300 1.1.0 [aquí](https://mega.nz/#!F5RCBAqZ!s1Rn-H1_ufdan8Y2ivL5EHMxr10xDb3k_KFn2iPTtFU), ó desde nuestra [Web](http://zimmcl.github.io/IngSoft-2016-SeDiceAtomico/).
 
 Por favor revise estas notas de la versión para conocer lo que ofrecemos, así como importantes observaciones referentes a problemas conocidos y sus soluciones.
 
@@ -59,13 +59,14 @@ Para más información acceda al manual de usuario desde [aquí](https://github.
  * Opción `Edición`no despliega opción alguna. Reemplazada por menú `MODELOS`.
  * Botón `CintaMatrix` sin función aparente. Removido.
  * Función exportar no genera correctamente los datos.
+ * Error en cálculo de metros después de valor 600 en velocidad.
 
 --
-<H4>Errores conocidos</H4>
- * Error en cálculo de metros después de valor 600 en velocidad. 
+<H4>Errores conocidos</H4> 
  * Modelo `BeatModel` mantiene sonido si se cierra la aplicación.
  * En Dual View, la carga del usuario en la pantalla extendida provoca fallo en la interfaz de usuario.
- * La creación de `NUEVA PERSONA` permite cargar valores de edad y peso distinto de números. 
+ * La creación de `NUEVA PERSONA` permite cargar valores de edad y peso distinto de números.
+ * Durante el tiempo que tarda en estabilizarse la velocidad, el panel derecho de la interfaz sufre perturbaciones. 
 
 --
 <H4>Soporte discontinuado para <i>CintaMatrix 300 v1.0.0 Beta</i></H4>
