@@ -14,4 +14,13 @@ Funciones / Seguridad de Datos: Identificar cada tipo de usuario y las funciones
  * Crear pruebas para cada tipo de usuario y verificar cada permiso, creando transacciones específicas para cada tipo de usuario.
  * Para cada tipo de usuario conocido, las funciones, datos apropiados y todas las transacciones funcionan como se esperaba.
 
+--
+<H4>Pruebas</H4>
+||<p align=center>Especificación de la prueba</p>|
+|:--|:--|
+|Descripción|Acceso del usuario a la opción CintaMatrix Skin|   
+|Objetivo|Comprobar que sólo los usuarios autorizados, no anónimos, tienen acceso a la opción CintaMatrix Skin|
+|Pruebas a realizar|1. Comprobar que un usuario autorizado tiene acceso a la opción CintaMatrix Skin|
+||2. Comprobar que un usuario no autorizado tiene desactivada la opción CintaMatrix Skin|
+
 ---
