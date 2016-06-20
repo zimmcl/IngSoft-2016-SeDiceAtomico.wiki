@@ -13,11 +13,13 @@
 * Anexo
  * [[Formularios]]
 
+--
 **Requerimiento** 
 * [[Introducción RQ]]
 * [[Descripción general]]
 * [[Definición Requerimientos del Sistema]]
 
+--
 **Plan diseño de Arquitectura**
 * [[Introducción PA]]
 * [[Objetivos y limitaciones]]
@@ -25,8 +27,8 @@
  * [[Diagramas de Secuencia]]
 * [[Tamaño, Desempeño y Calidad]]
 
+--
 **Pruebas de Software**
-
 * [[Prueba Unitaria]]
 * [[Prueba de Sistema]]
  + [[Prueba de Usabilidad]]
@@ -37,10 +39,10 @@
 * [[Prueba Funcional]]
 * [[Reportes del sistema]]
 
+--
 **Release**
-
 * [[Versión 1.0.0 Beta]]
 * [[Versión 1.1.0]]
 * [[Manual de Usuario]]
-* [[Historial de revisiones]]
 
+---
