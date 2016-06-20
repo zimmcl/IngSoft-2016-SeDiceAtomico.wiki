@@ -64,8 +64,7 @@ Este documento consta de 7 secciones, que se describen a continuación:
 *  Sección 1 es simplemente una introducción a la arquitectura de software del SCC.
 *  En la Sección 2 se ocupa de los objetivos y las limitaciones de la arquitectura del sistema.
 *  La sección 3 describe la representación arquitectónica del sistema.
-*  La sección 4 describe los cinco puntos de vista en el que la documentación del sistema se divide siguiendo el Rational Unified Process (RUP). Una representación visual de estos cinco puntos de vista se puede ver en el diagrama del desarrollo del software del sistema.
-*  Sección 5 de este documento habla de otras consideraciones del sistema, tales como el tamaño y el rendimiento del sistema.
-*  Sección 6 describe algunos problemas de calidad del sistema.
+*  Sección 4 de este documento habla de otras consideraciones del sistema, tales como el tamaño y el rendimiento del sistema.
+*  Sección 5 describe algunos problemas de calidad del sistema.
 
 ---
