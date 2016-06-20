@@ -6,6 +6,7 @@
 |:--|
 |[Requisitos Funcionales](#1)|
 |[Requisitos No Funcionales](#2)|
+|[Matriz de trazabilidad](#3)|
 
 --
 <a name="1"></a>
@@ -50,5 +51,21 @@ En la siguiente tabla se muestra la lista de requerimientos no funcionales que c
 |RNF-07|El sistema debe ser capaz de procesar 4 vistas a la vez, cada una con su propio modelo y controlador|
 |RNF-08|El sistema debe bloquear las funcionalidades completas hasta que el usuario posea un perfil|
 |RNF-09|El uso simultaneo de varias vistas, modelos y controladores no debe ser fuente de conflictos de funcionamiento|
+
+<a name="3"></a>
+<H4>Matriz de requerimientos</H4>
+
+En esta sección se presenta la matriz de rastreabilidad de requerimientos y la matriz de trazabilidad de requisitos con casos de usos.
+Debido al tamaño de las mismas, y al hecho de que a medida que el proyecto avanza el proyecto pueden sufrir modificaciones (como ser: requerimientos que cambian de estado, aparecen nuevas versiones de requisitos, etc), las matrices se encuentran en el siguiente documento online:
+[matriz de trazabilidad](https://docs.google.com/spreadsheets/d/1GRN4i4Lqr70bGlzy9i2Y3qCrhR-DygccMF3qnDtPUmU/edit?usp=sharing)  
+El documento presenta las siguentes secciones, separadas en pestañas:
+* Matriz de requerimientos: Esta es la matriz de rastreabilidad de requerimientos. Aqui se detallan los requerimientos del
+                            sistema, se les asigna un código, y se detalla informacion como ser estado, prioridad,
+                            versión, etc
+*Instrucciones: Se muestran las instrucciones de llenado para la matriz de requeriminetos.
+*Matriz de requeriminetos y casos de uso: Aqui se encuentra la matriz de trazabilidad entre casos de uso y requeriminetos.
+                                          Tanto los requerimientos como los casos de uso se identifican por un código 
+                                          asignado a cada uno.
+*Casos de uso: Sección donde se especifican los casos de uso, y sus códigos de identificación asignados.
 
 
