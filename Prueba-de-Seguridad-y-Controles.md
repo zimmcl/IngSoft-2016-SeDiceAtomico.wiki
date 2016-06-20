@@ -18,6 +18,14 @@ Funciones / Seguridad de Datos: Identificar cada tipo de usuario y las funciones
 <H4>Pruebas</H4>
 ||<p align=center>Especificación de la prueba</p>|
 |:--|:--|
+|Descripción|Cargar estado|   
+|Objetivo|Comprobar la correcta recuperación de toda la información del usuario asociada al archivo de guardado.|
+|Pruebas a realizar|1. Seleccionar un usuario que se haya registrado previamente y cargar su estado.|
+||2. Comprobar que el estado de usuario cargado presente todos los datos.|
+
+
+||<p align=center>Especificación de la prueba</p>|
+|:--|:--|
 |Descripción|Acceso del usuario a la opción CintaMatrix Skin|   
 |Objetivo|Comprobar que sólo los usuarios autorizados, no anónimos, tienen acceso a la opción CintaMatrix Skin|
 |Pruebas a realizar|1. Comprobar que un usuario autorizado tiene acceso a la opción CintaMatrix Skin|
