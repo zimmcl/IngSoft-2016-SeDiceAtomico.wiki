@@ -23,7 +23,7 @@ Modelar, implementar y documentar un sistema requiere que el sistema se ve desde
  * [[Diagrama de Componentes]]
  * [Diagrama de Paquetes](#D3) 
 4. **_Vista de proceso_**: enfocada en el comportamiento del sistema en tiempo de ejecución. El diagrama UML a utilizar es:
- * [[Diagrama de Actividad]] 
+ * [[Diagrama de Actividad]](#D4) 
 5. **_Vista física_**: relacionada con la topología de componentes de software en la capa física, así como las conexiones físicas entre los componentes. El diagrama UML a utilizar es:
  * [[Diagrama de despliegue]]
 
@@ -106,8 +106,15 @@ Se continúa este proceso hasta que se hayan satisfecho todos los requerimientos
 ![SCC](https://s31.postimg.org/n3czjcmyz/Scc_exclusivo.png)
 
 --
+<H4>Vista de desarrollo</H4>
 <a name="D3"></a>
 <H5>Diagrama de Paquetes</H5>
 ![Paquetes](http://s33.postimg.org/53f71vs73/SCC_UML_M_Diagrama_Paquetes_1_0_0.jpg)
+
+--
+<H4>Vista de proceso</H4>
+<a name="D4"></a>
+<H5>Diagrama de Actividad</H5>
+![Actividades](https://s31.postimg.org/52wy01i3f/Actividades.png)
 
 ---
