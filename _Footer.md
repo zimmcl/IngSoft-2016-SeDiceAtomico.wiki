@@ -8,7 +8,7 @@
 | [[Introducción RQ]] | [[Descripción general]] | [[Definición Requerimientos del Sistema]] |
 
 <H5 align=center>Plan diseño de Arquitectura</H5>
-| [[Introducción PA]] | [[Objetivos y limitaciones]] | [[Representación de la arquitectura]] | [[Tamaño y desempeño]] | [[Calidad]] |
+| [[Introducción PA]] | [[Objetivos y limitaciones]] | [[Representación de la arquitectura]] | [[Tamaño, Desempeño y Calidad]] |
 
 <H5 align=center>Pruebas de Software</H5>
 
