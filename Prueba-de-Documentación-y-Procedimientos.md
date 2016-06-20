@@ -13,6 +13,7 @@ Evaluar la exactitud y claridad de la documentación del usuario y para determin
  * Todas las pruebas planeadas han sido ejecutadas.
  * Todos los defectos que se identificaron han sido tenidos en cuenta.
 
+--
 <H4>Prueba a realizar</H4>
 Se provee a una persona como único medio de información el [Manual de usuario](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Manual-de-Usuario) y se mide el tiempo que emplea en:
  1. Acceder y/o descargar la aplicación.
@@ -22,5 +23,8 @@ Se provee a una persona como único medio de información el [Manual de usuario]
  5. Hacer uso de las funcionalidades.
  6. Interactuar con los diferentes Skin.
  7. Interactuar con las demás funcionalidades.
+
+<H4>Prueba a realizar</H4>
+Se compromete a la totalidad de los miembros del equipo de trabajo a verificar la consistencia de cada item contemplado en la [WIKI](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki) y la verificación de los enlances existentes en cada sección
 
 ---
