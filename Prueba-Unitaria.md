@@ -46,3 +46,5 @@ Se realizan pruebas unitarias sobre la clase **SccModel**, verificando el correc
 <H4>Herramienta usada</H4>
 |[JUnit](http://junit.org/junit4/)|
 |:--|
+
+---
