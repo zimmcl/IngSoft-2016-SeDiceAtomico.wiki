@@ -12,7 +12,7 @@
 
 <H5 align=center>Pruebas de Software</H5>
 
-| [[Prueba Unitaria]] | [[Prueba de Usabilidad]] | [[Prueba de Documentación y Procedimientos]] | [[Prueba de Seguridad y Controles]] |[[Prueba Beta]] | [[Prueba de Instalación y Configuración]] | [[Prueba Funcional]] | [[Reportes de sistema]] |
+| [[Prueba Unitaria]] | [[Prueba de Usabilidad]] | [[Prueba de Documentación y Procedimientos]] | [[Prueba de Seguridad y Controles]] |[[Prueba Beta]] | [[Prueba de Instalación y Configuración]] | [[Prueba Funcional]] | [[Reportes del sistema]] |
 
 <H5 align=center>Release</H5>
 
