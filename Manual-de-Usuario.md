@@ -26,6 +26,8 @@
 
 <a name="2"></a>
 <H3>Conceptos importantes</H3>
+Si aún no dispone del producto por favor diríjase a nuestro [sitio](http://zimmcl.github.io/IngSoft-2016-SeDiceAtomico/) para su descarga ó utilice el siguiente [enlance]().
+
 <H4>Ingreso a la aplicación</H4>
 <p align=justify>Desde el directorio donde la aplicación se encuentra alocada, realice doble clic sobre el icono nombrado <b>CintaMatrix300.jar</b>. Una vez hecha la acción se inicia la aplicación.
 A continuación se presenta la pantalla inicial de la aplicación:
