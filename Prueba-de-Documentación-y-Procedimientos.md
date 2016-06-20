@@ -22,4 +22,5 @@ Se provee a una persona como único medio de información el [Manual de usuario]
  5. Hacer uso de las funcionalidades.
  6. Interactuar con los diferentes Skin.
  7. Interactuar con las demás funcionalidades.
+
 ---
