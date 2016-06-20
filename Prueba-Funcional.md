@@ -25,39 +25,39 @@ Se ejecuta cada caso de uso, flujo de caso de uso, o función, usando datos vál
 A continuacion, se nombran que requerimientos funcionales seran sometidos a pruebas, y cual sera el plan para probar dichos requisitos:
 
 * Permite a los usuarios del sistema acceder a ella: 
-	-Se hace doble click o boton derecho y 	selecciona "abrir" sobre el archivo ejecutable.
-	-Se comprueba que se abra la vista principal.
+	-1. Se hace doble click o boton derecho y 	selecciona "abrir" sobre el archivo ejecutable.
+	-2. Se comprueba que se abra la vista principal.
 
 * Permite al usuario darse de alta en el sistema:
-	-Se abre la aplicacion.
-	-Se selecciona "Inicio->Nueva Persona".
-	-Se introducen los datos correspondientes a los campos nombre, edad y peso. Luego se presiona aceptar.
-	-A continuacion, se selecciona el escritorio como direccion a guardar el archivo.
-	-Se selecciona "Inicio->Cargar".
-	-Se selecciona el archivo guardado previamente.
-	-Por ultimo, se hace click sobre el boton azul "iniciar" de la interfaz, y se comprueba que los datos mostrados en   los campos usuario, nombre y edad correspondan con los ingresados anteriormente.
+	-1. Se abre la aplicacion.
+	-2. Se selecciona "Inicio->Nueva Persona".
+	-3. Se introducen los datos correspondientes a los campos nombre, edad y peso. Luego se presiona aceptar.
+	-4. A continuacion, se selecciona el escritorio como direccion a guardar el archivo.
+	-5. Se selecciona "Inicio->Cargar".
+	-6. Se selecciona el archivo guardado previamente.
+	-7. Por ultimo, se hace click sobre el boton azul "iniciar" de la interfaz, y se comprueba que los datos mostrados  en los campos usuario, nombre y edad correspondan con los ingresados anteriormente.
 
 * Permite al usuario iniciar la cinta de correr:
-	-Se carga un usuario creado previamente.
-	-Se presiona el boton azul "Iniciar".
-	-Paso seguido, se presiona el boton "on" de la ventana "Visualizacion".
-	-La animacion debe empezar a correr.
+	-1. Se carga un usuario creado previamente.
+	-2. Se presiona el boton azul "Iniciar".
+	-3. Paso seguido, se presiona el boton "on" de la ventana "Visualizacion".
+	-4. La animacion debe empezar a correr.
 
 * Permite al usuario cerrar la aplicación:
-	-Se abre la aplicacion.
-	-Se oprime el boton "salir" estandar en la ventana principal.
-	-Abrir el administrador de tareas en Windows.
-	-En la pestaña "procesos", verificar que no se encuentre el proceso "javaw.exe".
-	-Se repite la misma prueba, pero cerrandose la aplicacion dede "Inicio->Salir".
+	-1. Se abre la aplicacion.
+	-2. Se oprime el boton "salir" estandar en la ventana principal.
+	-3. Abrir el administrador de tareas en Windows.
+	-4. En la pestaña "procesos", verificar que no se encuentre el proceso "javaw.exe".
+	-5. Se repite la misma prueba, pero cerrandose la aplicacion dede "Inicio->Salir".
 
 * Permite al usuario ver la velocidad actual:
-	-Se inicia la aplicacion.
-	-Se carga un usuario creado previamente.
-	-Se da inicio apretando el boton "Iniciar".
-	-Desde la ventana "Visualizacion, se oprime el boton "on".
-	-Se comprueba que a medida que pasa el tiempo, el valor mostrado en el campo "velocidad" varie hasta mostrar  40mtr/min.
-	-Se ingresa el valor "100" en el cuadro correspondiente al seteo de velocidad.
-	-Se verifica que la velocidad que ahora alcanza sea de 100mtr/min.
+	-1. Se inicia la aplicacion.
+	-2. Se carga un usuario creado previamente.
+	-3. Se da inicio apretando el boton "Iniciar".
+	-4. Desde la ventana "Visualizacion, se oprime el boton "on".
+	-5. Se comprueba que a medida que pasa el tiempo, el valor mostrado en el campo "velocidad" varie hasta mostrar  40mtr/min.
+	-6. Se ingresa el valor "100" en el cuadro correspondiente al seteo de velocidad.
+	-7. Se verifica que la velocidad que ahora alcanza sea de 100mtr/min.
 
 --
 <H4>Matriz de trazabilidad</H4>
