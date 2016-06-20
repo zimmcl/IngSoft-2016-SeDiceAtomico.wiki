@@ -70,9 +70,13 @@ El patrón de diseño utilizado para crear el SCC es el patrón de diseño MVC (
 
 En el proyecto la Vista implementará el patrón de diseño **Composite**, el Controlador el patrón **Strategy** y el Modelo hará uso del patrón **Observer**
 
-![](https://s32.postimg.org/wm4chkod1/Diagrama_MVC.png)
+![](https://s32.postimg.org/nbn2iu3t1/Diagrama_MVC.png)
  
---
+<H5>Mención al patrón de diseño <b><i>TemplateMethod</i></b></H5>
+Fue utilizado para implementar la funcionalidad de los Skin. Cada Skin redefine el comportamiento del Regulador (Tiempo que tarda el modelo en alcanzar la velocidad seteada) a partir de un factor particular de cada clase.
+La funcionalidad principal del modelo sigue estando en la clase "Padre" SccModel.
+
+---
 <a name="3"></a>
 <H4>Proceso de arquitectura</H4>
 <p align=justify>SCC sigue el Rational Unified Process (RUP), cuyo objetivo es permitir la producción de software de alta calidad que satisfaga las necesidades del usuario final dentro del tiempo establecido. El RUP es un proceso iterativo dividido en cuatro fases: <b>inicio</b> (establecimiento y modelado del proyecto y de los requisitos), <b>elaboración</b> (establecimiento del plan del proyecto y la arquitectura del sistema), la <b>construcción</b> (la implementación del sistema), y la <b>transición</b> (garantizar que se tiene un producto preparado para su entrega a la comunidad).
