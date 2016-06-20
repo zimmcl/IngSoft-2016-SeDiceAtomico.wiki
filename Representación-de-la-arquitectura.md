@@ -51,7 +51,7 @@ La funcionalidad principal del modelo sigue estando en la clase "Padre" SccModel
 
 ![DiagramaRUP](https://s32.postimg.org/j0r0h39dh/RUPDiagrama.png)
 
-Durante la <b>fase inicial</b>,se definirán el modelo de negocio, [[documento de visión]], [especificación de requerimientos](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Definici%C3%B3n-Requerimientos-del-Sistema) y [diagrama de requerimientos](). Además se incluyen los criterios necesarios para el buen desarrollo del sistema, una estimación de los recursos necesarios para completar el sistema, y ​​un calendario de los principales hitos. El [documento de visión]() define el alcance y el objetivo de alto nivel del proyecto ayudando a establecer expectativas, reducir riesgo e identificar principales grupos de interés del proyecto.
+Durante la <b>fase inicial</b>,se definirán el modelo de negocio, [[documento de visión]], [especificación de requerimientos](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Definici%C3%B3n-Requerimientos-del-Sistema) y [[diagrama de requerimientos]]. Además se incluyen los criterios necesarios para el buen desarrollo del sistema, una estimación de los recursos necesarios para completar el sistema, y ​​un calendario de los principales hitos. El [[documento de visión]] define el alcance y el objetivo de alto nivel del proyecto ayudando a establecer expectativas, reducir riesgo e identificar principales grupos de interés del proyecto.
 
 Durante la <b>fase de elaboración</b>, se seleccionan los [caso de uso](#C1) que permiten definir la arquitectura base del sistema. Se trabaja con [diagrama de clase](#D1) y [diagrama de secuencia](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Diagramas-de-Secuencia).
 
