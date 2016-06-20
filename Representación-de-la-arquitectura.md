@@ -11,24 +11,40 @@
 <a name="1"></a>
 <H4>Vistas de Arquitectura</H4>
 Modelar, implementar y documentar un sistema requiere que el sistema se ve desde diferentes perspectivas. Debido a esto, la arquitectura del SCC estará representada por el modelo de vistas de arquitectura "4+1"
- 
-1. **_Vista lógica_**: enfocada en la descripción de la estructura y funcionalidad del sistema. Los diagramas UML que se utilizan son: 
+
+1. **Escenario**: describir secuencias de interacciones entre objetos, y entre procesos. El diagrama UML a utilizar es:
+ * [Casos de uso](#1) 
+2. **_Vista lógica_**: enfocada en la descripción de la estructura y funcionalidad del sistema. Los diagramas UML que se utilizan son: 
  * [Diagrama de Clase](#D1)
  * [Diagrama de Secuencia](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Diagramas-de-Secuencia)
-2. **_Vista de desarrollo_**: enfocada en la administración de los artefactos de software. Los diagramas UML que se utilizan son:
+3. **_Vista de desarrollo_**: enfocada en la administración de los artefactos de software. Los diagramas UML que se utilizan son:
  * [[Diagrama de Componentes]]
  * [Diagrama de Paquetes](#D3) 
-3. **_Vista de proceso_**: enfocada en el comportamiento del sistema en tiempo de ejecución. El diagrama UML a utilizar es:
+4. **_Vista de proceso_**: enfocada en el comportamiento del sistema en tiempo de ejecución. El diagrama UML a utilizar es:
  * [[Diagrama de Actividad]] 
-4. **_Vista física_**: relacionada con la topología de componentes de software en la capa física, así como las conexiones físicas entre los componentes. El diagrama UML a utilizar es:
+5. **_Vista física_**: relacionada con la topología de componentes de software en la capa física, así como las conexiones físicas entre los componentes. El diagrama UML a utilizar es:
  * [[Diagrama de despliegue]]
-5. **Escenario**: describir secuencias de interacciones entre objetos, y entre procesos. El diagrama UML a utilizar es:
- * [Casos de uso](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Descripci%C3%B3n-general#diagrama-de-casos-de-uso)  
 
 ![Arquitectura](http://s33.postimg.org/a6rwgq2rj/4_1_Arquitectura.png)
 
 --
 
+<a name"1"></a>
+<H4>Escenario - Vista de Casos de Uso</H4>
+![](https://s32.postimg.org/ock7kjaet/Diagrama_De_Casos_Uso.png)
+
+<H5>Descripción de los Casos de Uso más relevantes</H5>
+ 1. _Nueva Persona_: El usuario crea un registro con sus datos.
+ 2. _Cargar_: El usuario carga su registro al sistema.
+ 3. _Guardar_: El usuario guarda su progreso.
+ 4. _Selección de modelos_: Se produce cuando el usuario accede al menú `MODELOS` y elije una de las opciones desplegadas.
+ 5. _Usuario anónimo_: Permite un uso restringido de las funcionalidades del sistema.
+ 6. _Hacer uso de CintaMatrix_: Se produce cuando el usuario anónimo o autentificado interacciona con los elementos existentes en la interfaz interna Visualización.
+ 7. _Cambiar Skin_: Permite al usuario alternar entre diferentes Skin de uso. 
+ 8. _Cambiar modelo en tiempo de ejecución_: Se produce cuando el usuario previa selección de la opción `MultiplesView` dentro del menú `MODELOS`, interactua con la interfaz cambiando el modelo.
+
+
+--
 <H4>Vista lógica</H4>
 <a name="D1"></a>
 <H5>Diagrama de clases</H5>
