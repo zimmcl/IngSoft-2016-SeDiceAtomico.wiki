@@ -25,8 +25,8 @@ Se ejecuta cada caso de uso, flujo de caso de uso, o función, usando datos vál
 A continuacion, se nombran que requerimientos funcionales seran sometidos a pruebas, y cual sera el plan para probar dichos requisitos:
 
 * Permite a los usuarios del sistema acceder a ella: 
-	-1. Se hace doble click o boton derecho y 	selecciona "abrir" sobre el archivo ejecutable.
-	-2. Se comprueba que se abra la vista principal.
+	1. Se hace doble click o boton derecho y selecciona "abrir" sobre el archivo ejecutable.
+	2. Se comprueba que se abra la vista principal.
 
 * Permite al usuario darse de alta en el sistema:
 	-1. Se abre la aplicacion.
