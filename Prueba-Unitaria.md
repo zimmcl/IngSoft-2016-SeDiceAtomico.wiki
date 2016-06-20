@@ -29,7 +29,18 @@ Se busca asegurar que el código funciona de acuerdo con las especificaciones y 
 
 --
 <H4>Módulos bajo prueba</H4>
-{texto}
+
+Se realizan pruebas unitarias sobre la clase **SccModel**, verificando el correcto funcionamiento de los siguientes métodos.
+
+- **On**: Verificar el arranque del modelo, el valor de velocidad de inicial, y la correcta llegada a la velocidad fijada.
+- **Off**: Verificar el cambió de velocidad a 0, con un cambio progresivo, y la correcta detención del modelo. Verificar que el regulador se apaga al detenerse la cinta.
+- **Pause**: Chequear la correcta detención de la cinta y el guardado de la velocidad actual. Verificar que el regulador sigue en funcionamiento.
+- **Resume**:Verificar el arranque del sistema dede un estado de Pausa. Chequear el alcance de la velocidad registrada.
+- **ModifyCurrentSpeed**:Verificar el cambio inmediato de velocidad actual.
+- **GetSpeed**:Chequear la devolución de velocidad actual.
+- **GetTargetSpeed**:Chequeacion de un regulador al modelo y la correcta obtencion del mismo.ar la devolucion de velocidad objetivo.
+- **GetMetros**: Verificar la obtencion del campo *metros*.
+- **GetRegulador**: Verificar la correcta asignacion de un regulador al modelo y la correcta obtencion del mismo.
 
 --
 <H4>Herramienta usada</H4>
