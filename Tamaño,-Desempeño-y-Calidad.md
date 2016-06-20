@@ -14,3 +14,12 @@ Herramienta utilizada [JProfiler](https://www.ej-technologies.com/products/jprof
 ![CPU](https://s31.postimg.org/qizlcfziz/Carga_CPU.png)
 
 Mediciones realizadas con carga máxima del sistema.
+
+--
+<H4>Calidad</H4>
+ * La arquitectura de software es compatible con requisito no funcional [4] (RNF-04).
+ * La interfaz de usuario de escritorio será compatible con Windows 7 ó posterior.
+ * La interfaz de usuario del Sistema estará diseñado para la facilidad de uso y deberá ser apropiado para una comunidad de usuarios con conocimientos informáticos sin formación adicional en el sistema.
+ * Las actualizaciones aplicadas al sistema se distribuirán bajo nuevas versiones, descargables desde la página web del proyecto.
+
+---
