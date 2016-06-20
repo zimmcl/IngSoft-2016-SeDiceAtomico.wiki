@@ -56,8 +56,20 @@ Modelar, implementar y documentar un sistema requiere que el sistema se ve desde
 
 --
 <a name="D1"></a>
-<H5>Diagrama de clases</H5>
-![Clases](http://s33.postimg.org/4gk5fgcu7/Diagrama_de_Secuencia_Listo.png)
+<H5>Diagramas de clase</H5>
+<a name="C1"></a>
+<H5><i>Patrón Observer</i></H5>
+![Observer](https://s31.postimg.org/xibutkdkb/Patron_Observer.png)
+<a name="C2"></a>
+<H5><i>Patrón Strategy</i></H5>
+![Strategy](https://s31.postimg.org/7e5itw4or/Patron_Strategy.png)
+<a name="C3"></a>
+<H5><i>Patrón TemplateMethod</i></H5>
+![Template](https://s31.postimg.org/ue0qdp5mz/Patron_Template.png)
+<a name="C4"></a>
+<H5><i>SCC MODEL</i></H5>
+![SCC](https://s31.postimg.org/n3czjcmyz/Scc_exclusivo.png)
+
 --
 <a name="D3"></a>
 <H5>Diagrama de Paquetes</H5>
@@ -68,11 +80,11 @@ Modelar, implementar y documentar un sistema requiere que el sistema se ve desde
 <H4>Patrón de diseño de arquitectura</H4>
 El patrón de diseño utilizado para crear el SCC es el patrón de diseño MVC (Modelo Vista Controlador). El patrón de diseño MVC separa claramente el comportamiento, la presentación y el control de la aplicación. La modularidad de este patrón de diseño permite una fácil reutilización de código, un control más centralizado, errores más fáciles de localizar y código más fácil de modificar.
 
-En el proyecto la Vista implementará el patrón de diseño **Composite**, el Controlador el patrón **Strategy** y el Modelo hará uso del patrón **Observer**
+En el proyecto la Vista implementará el patrón de diseño **Composite**, el Controlador el patrón [**Strategy**](#C2) y el Modelo hará uso del patrón [**Observer**](#C1)
 
 ![](https://s32.postimg.org/nbn2iu3t1/Diagrama_MVC.png)
  
-<H5>Mención al patrón de diseño <b><i>TemplateMethod</i></b></H5>
+##### Mención al patrón de diseño [_TemplateMethod_](#C4)
 Fue utilizado para implementar la funcionalidad de los Skin. Cada Skin redefine el comportamiento del Regulador (Tiempo que tarda el modelo en alcanzar la velocidad seteada) a partir de un factor particular de cada clase.
 La funcionalidad principal del modelo sigue estando en la clase "Padre" SccModel.
 
