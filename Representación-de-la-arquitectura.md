@@ -14,7 +14,7 @@
 Modelar, implementar y documentar un sistema requiere que el sistema se ve desde diferentes perspectivas. Debido a esto, la arquitectura del SCC estará representada por el modelo de vistas de arquitectura "4+1"
 
 1. **Escenario**: describir secuencias de interacciones entre objetos, y entre procesos. El diagrama UML a utilizar es:
- * [Casos de uso](#C1) 
+ * [Casos de uso](#CU1) 
 2. **_Vista lógica_**: enfocada en la descripción de la estructura y funcionalidad del sistema. Los diagramas UML que se utilizan son:
  * [Diagrama de paquetes arquitectónicos](#D0) 
  * [Diagrama de Clase](#D1)
@@ -65,7 +65,7 @@ Se continúa este proceso hasta que se hayan satisfecho todos los requerimientos
 <a name="4"></a>
 <H4>Descomposición vista arquitectónica</H4>
 
-<a name"C1"></a>
+<a name"CU1"></a>
 <H4>Escenario - Vista de Casos de Uso</H4>
 ![](https://s32.postimg.org/ock7kjaet/Diagrama_De_Casos_Uso.png)
 
