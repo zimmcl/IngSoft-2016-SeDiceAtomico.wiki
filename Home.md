@@ -26,3 +26,7 @@
 | 1.4.0 | 19/06/2016  | Agregado Release Notes |
 | 1.5.0 | 19/06/2016  | Agregado Documentación de Pruebas |
 | 1.5.1 | 19/06/2016  | Modificación de disposición de elementos en [[Representación de la arquitectura]] |
+| 1.5.2 | 23/06/2016  | Se editaron enlaces en [Gestión de la Construcción de Software](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-del-software) |
+||| Se realizaron correcciones ortográficas en [Matriz de trazabilidad](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Definici%C3%B3n-Requerimientos-del-Sistema)|
+||| Se edito [Introducción PA](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Introducci%C3%B3n-PA#5)|
+||| Se agrego el equipo sobre el que se realizaron pruebas de [tamaño y desempeño](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Tama%C3%B1o%2C-Desempe%C3%B1o-y-Calidad) |
