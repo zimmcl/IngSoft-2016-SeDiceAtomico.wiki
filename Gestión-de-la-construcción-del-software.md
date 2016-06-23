@@ -10,12 +10,12 @@ Están configurados para que se ejecuten de forma automática en cada actualizac
 
 Se pueden realizar alternativamente y en forma paralela pruebas locales de forma manual. Esta práctica no es recomendable a la hora de testear códigos extensos, pero llegando a ser útil para segmentos acotados de código.
 
-Para más información sobre los test aplicados al proyecto acceder a:
- <p align=center>[[Prueba de unidad]]</p>
- <p align=center>[[Prueba de componentes]]</p>
- <p align=center>[[Prueba de sistema]]</p>
- <p align=center>[[Prueba de escenario]]</p>
- <p align=center>[[Prueba no funcional]]</p>
+Para más información sobre los test aplicados al proyecto acceder a: <sup>1</sup>
+ <p align=center>[Prueba Unitaria](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-Unitaria)</p>
+ <p align=center>[Prueba de Sistema](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-de-sistema)</p>
+ <p align=center>[Prueba Beta](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-Beta)</p>
+ <p align=center>[Prueba de Instalación y Configuración](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-de-Instalaci%C3%B3n-y-Configuraci%C3%B3n)</p>
+ <p align=center>[Prueba Funcional](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-Funcional)</p>
 
 --
 
@@ -28,3 +28,5 @@ Travis se utiliza como herramienta de integración continua:
 |Dirección | https://travis-ci.org/zimmcl/IngSoft-2016-SeDiceAtomico |
 
 ---
+
+1. Se editaron enlaces a pruebas del proyecto.</a>
