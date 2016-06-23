@@ -118,7 +118,7 @@ Se continúa este proceso hasta que se hayan satisfecho todos los requerimientos
 
 <a name="D3"></a>
 <H5>Diagrama de Paquetes</H5>
-![Paquetes](https://s32.postimg.org/g25smnahh/Diagrama_De_Paquetes.png)
+<a href="https://s32.postimg.org/g25smnahh/Diagrama_De_Paquetes.png"><img width="700" src="https://s32.postimg.org/g25smnahh/Diagrama_De_Paquetes.png"></a>
 
 --
 <H4>Vista de proceso</H4>
