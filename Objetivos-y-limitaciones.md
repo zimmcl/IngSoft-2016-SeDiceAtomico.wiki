@@ -9,7 +9,9 @@ Algunos requerimientos y restricciones del sistema tienen una incidencia signifi
 
 Las principales limitaciones de diseño e implementación para el sistema son:
 
-1. 
-2. 
+1. Simplicidad.
+2. Flexibilidad.
 
 Una lista completa de los requisitos del sistema se puede ver en la sección [Requisitos de Alto Nivel](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Definici%C3%B3n-Requerimientos-del-Sistema).
+
+---
