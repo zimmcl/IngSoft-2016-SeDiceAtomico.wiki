@@ -15,6 +15,11 @@ Herramienta utilizada [JProfiler](https://www.ej-technologies.com/products/jprof
 
 Mediciones realizadas con carga máxima del sistema.
 
+Equipo de prueba:<sup>1</sup>
+ * Intel i5-3230M CPU 2.60 GHz
+ * Grafica: Intel HD Graphics 4000
+ * RAM: 8Gb
+
 --
 <H4>Calidad</H4>
  * La arquitectura de software es compatible con requisito no funcional [4] (RNF-04).
@@ -23,3 +28,4 @@ Mediciones realizadas con carga máxima del sistema.
  * Las actualizaciones aplicadas al sistema se distribuirán bajo nuevas versiones, descargables desde la página web del proyecto.
 
 ---
+1. Se incluyo información sobre el equipo donde se realizaron las pruebas
