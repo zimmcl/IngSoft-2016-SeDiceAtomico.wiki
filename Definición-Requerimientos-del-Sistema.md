@@ -56,17 +56,18 @@ En la siguiente tabla se muestra la lista de requerimientos no funcionales que c
 <H4>Matriz de requerimientos</H4>
 
 En esta sección se presenta la matriz de rastreabilidad de requerimientos y la matriz de trazabilidad de requisitos con casos de usos.
-Debido al tamaño de las mismas, y al hecho de que a medida que el proyecto avanza el proyecto pueden sufrir modificaciones (como ser: requerimientos que cambian de estado, aparecen nuevas versiones de requisitos, etc), las matrices se encuentran en el siguiente documento online:
+Debido al tamaño de las mismas, y al hecho de que a medida que el proyecto avanza éste pueden sufrir modificaciones (como ser: requerimientos que cambian de estado, aparecen nuevas versiones de requisitos, etc), las matrices se encuentran en el siguiente documento online:
 [matriz de trazabilidad](https://docs.google.com/spreadsheets/d/1GRN4i4Lqr70bGlzy9i2Y3qCrhR-DygccMF3qnDtPUmU/edit?usp=sharing)  
 
-El documento presenta las siguentes secciones, separadas en pestañas:
-* Matriz de requerimientos: Esta es la matriz de rastreabilidad de requerimientos. Aqui se detallan los requerimientos del
-                            sistema, se les asigna un código, y se detalla informacion como ser estado, prioridad,
+El documento presenta las siguientes secciones, separadas en pestañas:
+* Matriz de requerimientos: Esta es la matriz de rastreabilidad de requerimientos. Aquí se detallan los requerimientos del
+                            sistema, se les asigna un código, y se detalla información como ser estado, prioridad,
                             versión, etc
-* Instrucciones: Se muestran las instrucciones de llenado para la matriz de requeriminetos.
-* Matriz de requeriminetos y casos de uso: Aqui se encuentra la matriz de trazabilidad entre casos de uso y requerimientos    
+* Instrucciones: Se muestran las instrucciones de llenado para la matriz de requerimientos.
+* Matriz de requerimientos y casos de uso: Aquí se encuentra la matriz de trazabilidad entre casos de uso y requerimientos    
                                           Tanto los requerimientos como los casos de uso se identifican por un código 
                                           asignado a cada uno.
 * Casos de uso: Sección donde se especifican los casos de uso, y sus códigos de identificación asignados.
 
 
+---
