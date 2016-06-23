@@ -43,6 +43,9 @@ Se realizan pruebas unitarias sobre la clase **SccModel**, verificando el correc
 - **GetRegulador**: Verificar la correcta asignación de un regulador al modelo y la correcta obtención del mismo.
 
 ![Test](https://s32.postimg.org/a6cbi6h4l/Imagen_Test.png)
+
+![TestCoverage](https://s31.postimg.org/omjwyjc7v/Test_Coverage.png)
+
 --
 <H4>Herramienta usada</H4>
 |[JUnit](http://junit.org/junit4/)|
