@@ -1,5 +1,4 @@
-<H2 align=center>Información Adicional<H2>
-
+<H2 align=center>Información Adicional</H2>
 <H4>Lecciones aprendidas</H4>
 Con la realización de este trabajo aprendimos:
  * utilizar repositorios.
