@@ -95,26 +95,26 @@ Se continúa este proceso hasta que se hayan satisfecho todos los requerimientos
 <H5>Diagramas de clase</H5>
 <a name="C1"></a>
 <H5><i>Patrón Observer</i></H5>
-<a href="https://s31.postimg.org/xibutkdkb/Patron_Observer.png"><img width="600" src="https://s31.postimg.org/xibutkdkb/Patron_Observer.png"></a>
+<a href="https://s31.postimg.org/xibutkdkb/Patron_Observer.png"><img width="700" src="https://s31.postimg.org/xibutkdkb/Patron_Observer.png"></a>
 
 <a name="C2"></a>
 <H5><i>Patrón Strategy</i></H5>
-<a href="https://s31.postimg.org/7e5itw4or/Patron_Strategy.png"><img width="600" src="https://s31.postimg.org/7e5itw4or/Patron_Strategy.png"></a>
+<a href="https://s31.postimg.org/7e5itw4or/Patron_Strategy.png"><img width="700" src="https://s31.postimg.org/7e5itw4or/Patron_Strategy.png"></a>
 
 <a name="C3"></a>
 <H5><i>Patrón TemplateMethod</i></H5>
-<a href="https://s31.postimg.org/ue0qdp5mz/Patron_Template.png"><img width="600" src="https://s31.postimg.org/ue0qdp5mz/Patron_Template.png"></a>
+<a href="https://s31.postimg.org/ue0qdp5mz/Patron_Template.png"><img width="700" src="https://s31.postimg.org/ue0qdp5mz/Patron_Template.png"></a>
 
 <a name="C4"></a>
 <H5><i>SCC MODEL</i></H5>
-<a href="https://s31.postimg.org/n3czjcmyz/Scc_exclusivo.png"><img width="600" src="https://s31.postimg.org/n3czjcmyz/Scc_exclusivo.png"></a>
+<a href="https://s31.postimg.org/n3czjcmyz/Scc_exclusivo.png"><img width="700" src="https://s31.postimg.org/n3czjcmyz/Scc_exclusivo.png"></a>
 
 
 --
 <H4>Vista de desarrollo</H4>
 <a name="D2"></a>
 <H5>Diagrama de Componentes</H5>
-<a href="https://s31.postimg.org/ig8cr6lrf/Componentes.png"><img width="600" src="https://s31.postimg.org/ig8cr6lrf/Componentes.png"></a>
+<a href="https://s31.postimg.org/ig8cr6lrf/Componentes.png"><img width="700" src="https://s31.postimg.org/ig8cr6lrf/Componentes.png"></a>
 
 <a name="D3"></a>
 <H5>Diagrama de Paquetes</H5>
@@ -124,6 +124,6 @@ Se continúa este proceso hasta que se hayan satisfecho todos los requerimientos
 <H4>Vista de proceso</H4>
 <a name="D4"></a>
 <H5>Diagrama de Actividad</H5>
-<a href="https://s31.postimg.org/52wy01i3f/Actividades.png"><img width="600" src="https://s31.postimg.org/52wy01i3f/Actividades.png"></a>
+<a href="https://s31.postimg.org/52wy01i3f/Actividades.png"><img width="500" src="https://s31.postimg.org/52wy01i3f/Actividades.png"></a>
 
 ---
