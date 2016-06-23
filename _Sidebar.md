@@ -45,4 +45,5 @@
 * [[Versión 1.1.0]]
 * [[Manual de Usuario]]
 
----
+--
+[[Información adicional]]
