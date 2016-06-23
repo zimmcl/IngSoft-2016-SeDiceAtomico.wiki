@@ -30,3 +30,4 @@
 ||| Se realizaron correcciones ortográficas en [Matriz de trazabilidad](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Definici%C3%B3n-Requerimientos-del-Sistema)|
 ||| Se edito [Introducción PA](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Introducci%C3%B3n-PA#5)|
 ||| Se agrego el equipo sobre el que se realizaron pruebas de [tamaño y desempeño](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Tama%C3%B1o%2C-Desempe%C3%B1o-y-Calidad) |
+|||Edición de enlaces en [Representación de la arquitectura](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Representaci%C3%B3n-de-la-arquitectura)|
