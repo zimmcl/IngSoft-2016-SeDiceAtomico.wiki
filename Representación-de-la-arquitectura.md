@@ -67,7 +67,8 @@ Se continúa este proceso hasta que se hayan satisfecho todos los requerimientos
 
 <a name"CU1"></a>
 <H4>Escenario - Vista de Casos de Uso</H4>
-![](https://s32.postimg.org/ock7kjaet/Diagrama_De_Casos_Uso.png)
+<a href="https://s32.postimg.org/ock7kjaet/Diagrama_De_Casos_Uso.png"><img width="600" src="https://s32.postimg.org/ock7kjaet/Diagrama_De_Casos_Uso.png"></a>
+
 
 <H5>Descripción de los Casos de Uso más relevantes</H5>
  1. _Nueva Persona_: El usuario crea un registro con sus datos.
@@ -94,22 +95,26 @@ Se continúa este proceso hasta que se hayan satisfecho todos los requerimientos
 <H5>Diagramas de clase</H5>
 <a name="C1"></a>
 <H5><i>Patrón Observer</i></H5>
-![Observer](https://s31.postimg.org/xibutkdkb/Patron_Observer.png)
+<a href="https://s31.postimg.org/xibutkdkb/Patron_Observer.png"><img width="600" src="https://s31.postimg.org/xibutkdkb/Patron_Observer.png"></a>
+
 <a name="C2"></a>
 <H5><i>Patrón Strategy</i></H5>
-![Strategy](https://s31.postimg.org/7e5itw4or/Patron_Strategy.png)
+<a href="https://s31.postimg.org/7e5itw4or/Patron_Strategy.png"><img width="600" src="https://s31.postimg.org/7e5itw4or/Patron_Strategy.png"></a>
+
 <a name="C3"></a>
 <H5><i>Patrón TemplateMethod</i></H5>
-![Template](https://s31.postimg.org/ue0qdp5mz/Patron_Template.png)
+<a href="https://s31.postimg.org/ue0qdp5mz/Patron_Template.png"><img width="600" src="https://s31.postimg.org/ue0qdp5mz/Patron_Template.png"></a>
+
 <a name="C4"></a>
 <H5><i>SCC MODEL</i></H5>
-![SCC](https://s31.postimg.org/n3czjcmyz/Scc_exclusivo.png)
+<a href="https://s31.postimg.org/n3czjcmyz/Scc_exclusivo.png"><img width="600" src="https://s31.postimg.org/n3czjcmyz/Scc_exclusivo.png"></a>
+
 
 --
 <H4>Vista de desarrollo</H4>
 <a name="D2"></a>
 <H5>Diagrama de Componentes</H5>
-![Paquetes](https://s31.postimg.org/ig8cr6lrf/Componentes.png)
+<a href="https://s31.postimg.org/ig8cr6lrf/Componentes.png"><img width="600" src="https://s31.postimg.org/ig8cr6lrf/Componentes.png"></a>
 
 <a name="D3"></a>
 <H5>Diagrama de Paquetes</H5>
@@ -119,6 +124,6 @@ Se continúa este proceso hasta que se hayan satisfecho todos los requerimientos
 <H4>Vista de proceso</H4>
 <a name="D4"></a>
 <H5>Diagrama de Actividad</H5>
-![Actividades](https://s31.postimg.org/52wy01i3f/Actividades.png)
+<a href="https://s31.postimg.org/52wy01i3f/Actividades.png"><img width="600" src="https://s31.postimg.org/52wy01i3f/Actividades.png"></a>
 
 ---
