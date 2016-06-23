@@ -22,6 +22,7 @@
 
 <a name="3"></a>
 <H3 align=left>Terminología</H3>
+Por definir...
 
 --
 
@@ -60,11 +61,11 @@
 --
 <a name="5"></a>
 <H3 align=left>Resumen</H3>
-Este documento consta de 7 secciones, que se describen a continuación:
+Este documento consta de 4 secciones, que se describen a continuación:<sup>1</sup>
 *  Sección 1 es simplemente una introducción a la arquitectura de software del SCC.
 *  En la Sección 2 se ocupa de los objetivos y las limitaciones de la arquitectura del sistema.
 *  La sección 3 describe la representación arquitectónica del sistema.
-*  Sección 4 de este documento habla de otras consideraciones del sistema, tales como el tamaño y el rendimiento del sistema.
-*  Sección 5 describe algunos problemas de calidad del sistema.
+*  Sección 4 de este documento habla de otras consideraciones del sistema, tales como el tamaño, el rendimiento del sistema y la calidad.
 
 ---
+1. Se corrigió la cantidad de secciones que presenta el documento.
