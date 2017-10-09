@@ -11,9 +11,8 @@ Las actividades, procesos, procedimientos y políticas del presente documento de
 
 ---
 <H3 align=left>Roles y Responsabilidades</H3>
---
 
-<H5 align=center>GPCM</H5>
+<H4 align=center>GPCM</H4>
 
 - Responsabilidad general de todos los artefactos propios o externos al proyecto, destinados al proyecto.
 - Responsabilidad en la creación de todas las ramas y sus políticas de manejo.
@@ -29,9 +28,8 @@ Las actividades, procesos, procedimientos y políticas del presente documento de
 - Se encarga de supervisar que el equipo de desarrollo utilice el repositorio durante el ciclo de vida del proyecto.
 - Su tarea se extiende a definir los componentes de desarrollo, el control de accesos, las políticas generales, y la consecución de hitos.
 
---
 
-<H5 align=center>TPCM</H5>
+<H4 align=center>TPCM</H4>
 
 - Ayudar en la creación de etiquetas y ramas.
 - Ayudar en las actividades de fusión de ramas.
@@ -41,9 +39,8 @@ Las actividades, procesos, procedimientos y políticas del presente documento de
 - Garantizar la integridad del producto y la trazabilidad de los elementos de configuración de propiedad del equipo.
 - Participar en las auditorías.
 
---
 
-<H5 align=center>DEV</H5>
+<H4 align=center>DEV</H4>
 
 - Aplicar los ítems de configuración al desarrollo del software.
 - Crear vistas de diseño con herramientas UML.
