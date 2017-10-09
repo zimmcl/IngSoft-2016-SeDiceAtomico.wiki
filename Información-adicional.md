@@ -1,6 +1,7 @@
 <H2 align=center>Información Adicional</H2>
 <H4>Lecciones aprendidas</H4>
 Con la realización de este trabajo aprendimos:
+
  * utilizar repositorios.
  * a gestionar artefactos mediante la gestión de versiones y del manejo de configuraciones.
  * la utilidad de los diagramas. Esto simplifico mucho la tarea de la producción de código y ayudaron a entender mejor el problema.
