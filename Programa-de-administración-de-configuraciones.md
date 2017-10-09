@@ -35,24 +35,22 @@ En donde,
 Ejemplo:
 > SCC-1.0.0_060316     “Versión 1.0.0 del proyecto SCC – Fecha: 06/03/2016”
 
---
-
-####Consideraciones
+#### Consideraciones
 El etiquetado deberá ser del tipo Anotado, agregándole un mensaje que identifique la versión y fecha de creación.
 
 Ejemplo:
 >Etiqueta –a SCC-1.0.0_060316 –m “Versión 1.0.0 – Fecha: 06/03/16” 
 
---
 
-####Herramienta de Control de Versión
+#### Herramienta de Control de Versión
 | Campo    |           Valor                                     |
 | -------- | --------------------------------------------------- |
 |Dirección |https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico |
 
 ---
-###Gestión de ramas y políticas de fusión
---
+
+### Gestión de ramas y políticas de fusión
+
 ### Gestión de ramas
 Tipos de ramas que serán utilizados:
 - **Rama de integración**: el master se define como la rama principal de la integración. Se crea de forma predeterminada por Github cuando se inicializa el repositorio.
@@ -116,8 +114,6 @@ Se debe agregar un mensaje a cada fusión, especificando las ramas interviniente
 Ejemplo:
 > De la rama SCC-1.1.0 se ramifica a los fines de corregir un error a la rama SCC-OF1-EZ-FIX. Corregido el error y garantizando la integridad y estabilidad se pasa a la fusión entre la rama SCC-1.1.0 y la rama SCC-OF1-EZ-FIX de la siguiente manera:
 > Desde SCC-1.1.0 -> merge --no-ff SCC-OF1-EZ-FIX –m “SCC-OF1-EZ-FIX -> SCC-1.1.0 – Motivo: <Descripción asociada en el gestor de cambio> – Fecha: 06/04/2016”
-
---
 
 ### Mapa
 ![Mapa de Ramas y Fusiones](http://s33.postimg.org/4f6cczhfj/SCC_CM_M_Esquema_Ramificaci_n_1_0_0.jpg)
