@@ -1,4 +1,4 @@
-<img src="http://s18.postimg.org/s9i419ltl/Se_dice_At_mico.jpg" width="150" height="150"</p>
+<img src="http://s18.postimg.org/s9i419ltl/Se_dice_At_mico.jpg" width="150" height="150"></p>
 ---
 **Plan CM**
 * [[Introducción]]
@@ -13,13 +13,13 @@
 * Anexo
  * [[Formularios]]
 
---
+---
 **Requerimiento** 
 * [[Introducción RQ]]
 * [[Descripción general]]
 * [[Definición Requerimientos del Sistema]]
 
---
+---
 **Plan diseño de Arquitectura**
 * [[Introducción PA]]
 * [[Objetivos y limitaciones]]
@@ -27,7 +27,7 @@
  * [[Diagramas de Secuencia]]
 * [[Tamaño, Desempeño y Calidad]]
 
---
+---
 **Pruebas de Software**
 * [[Prueba Unitaria]]
 * [[Prueba de Sistema]]
@@ -39,11 +39,11 @@
 * [[Prueba Funcional]]
 * [[Reportes del sistema]]
 
---
+---
 **Release**
 * [[Versión 1.0.0 Beta]]
 * [[Versión 1.1.0]]
 * [[Manual de Usuario]]
 
---
+---
 [[Información adicional]]
