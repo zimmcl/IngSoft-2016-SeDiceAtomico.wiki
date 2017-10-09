@@ -1,6 +1,6 @@
 <H2 align=center>Gestión de la Construcción del Software</H2>
 
-###Integración continua
+### Integración continua
 Se ejecutará en aquellas ramas que exigen que el código no se corrompa durante el desarrollo. Son útiles para detectar lo antes posibles cualquier defecto en el código. 
 Están configurados para que se ejecuten de forma automática en cada actualización de rama en el repositorio. Realizan  ejecución de pruebas unitarias y de sistema generando informes que contienen los resultados.
  	 
@@ -11,15 +11,15 @@ Están configurados para que se ejecuten de forma automática en cada actualizac
 Se pueden realizar alternativamente y en forma paralela pruebas locales de forma manual. Esta práctica no es recomendable a la hora de testear códigos extensos, pero llegando a ser útil para segmentos acotados de código.
 
 Para más información sobre los test aplicados al proyecto acceder a: <sup>1</sup>
- <p align=center>[Prueba Unitaria](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-Unitaria)</p>
- <p align=center>[Prueba de Sistema](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-de-sistema)</p>
- <p align=center>[Prueba Beta](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-Beta)</p>
- <p align=center>[Prueba de Instalación y Configuración](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-de-Instalaci%C3%B3n-y-Configuraci%C3%B3n)</p>
- <p align=center>[Prueba Funcional](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-Funcional)</p>
 
---
+* [Prueba Unitaria](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-Unitaria)
+* [Prueba de Sistema](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-de-sistema)
+* [Prueba Beta](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-Beta)
+* [Prueba de Instalación y Configuración](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-de-Instalaci%C3%B3n-y-Configuraci%C3%B3n)
+* [Prueba Funcional](https://github.com/zimmcl/IngSoft-2016-SeDiceAtomico/wiki/Prueba-Funcional)
 
-####Herramienta de Integración Continua
+
+#### Herramienta de Integración Continua
 
 Travis se utiliza como herramienta de integración continua:
 
