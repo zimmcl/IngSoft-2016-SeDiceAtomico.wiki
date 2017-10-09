@@ -3,16 +3,14 @@
 El uso del sistema de gestión de defectos se implementa a los fines de notificar la existencia de errores en el producto. Se recomiendo que se presenten para tal cometido  los siguientes ítems:
 - descripción detallada del fallo, 
 - severidad del evento:
-      - Bloqueador: inhibe la continuidad de desarrollo o pruebas del programa.
-      - Crítico: Crash de la aplicación, pérdida de datos o fuga de memoria severa.
-      - Mayor: pérdida mayor de funcionalidad, como datos de salida extremadamente incorrectos.
-      - Normal: una parte menor del producto no es funcional.
-      - Menor: pérdida menor de funcionalidad.
-      - Trivial: problema cosmético.
-      - Mejora: solicitud de nuevas características o funcionalidades. 
+  - Bloqueador: inhibe la continuidad de desarrollo o pruebas del programa.
+  - Crítico: Crash de la aplicación, pérdida de datos o fuga de memoria severa.
+  - Mayor: pérdida mayor de funcionalidad, como datos de salida extremadamente incorrectos.
+  - Normal: una parte menor del producto no es funcional.
+  - Menor: pérdida menor de funcionalidad.
+  - Trivial: problema cosmético.
+  - Mejora: solicitud de nuevas características o funcionalidades. 
 - forma de reproducirlo
-
---
 
 #### Ciclo de gestión de defectos
 1. Se crea una entrada. Ofrece una descripción incluyendo los puntos fijados en el inciso anterior. Si le es imposible cumplimentar algún ítem, dar motivos
@@ -23,7 +21,6 @@ El uso del sistema de gestión de defectos se implementa a los fines de notifica
 6. La entrada se programada para su resolución. Esto no implica fijar una fecha para cuando debe ser resuelta.
 7. El fallo es reparado. El cambio o conjunto de cambios que arreglan el fallo deben ser registrados en un comentario en la entrada, después de lo cual ésta es cerrada o marcada como resuelta.
 
---
 
 #### Herramienta de Gestión de defectos
 
