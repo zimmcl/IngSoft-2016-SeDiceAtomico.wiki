@@ -1,14 +1,12 @@
 <H3 align=center>Definición de Requerimientos del Sistema</H3>
 <H5 align=center>En este apartado se presentarán los requerimientos funcionales y no funcionales que deberán ser satisfechos por el sistema.</H5>
 
---
 |<H6 align=center>Índice</H6>
 |:--|
 |[Requisitos Funcionales](#1)|
 |[Requisitos No Funcionales](#2)|
 |[Matriz de trazabilidad](#3)|
 
---
 <a name="1"></a>
 <H4>Requisitos Funcionales</H4>
 En la siguiente tabla se muestra la lista de requerimientos funcionales del sistema SCC. Cada requisito contiene un identificador donde las dos primeras letras identifican que es un requisito funcional y un número que corresponde a la secuencia de los requisitos. Las columnas nombre y descripción definen el requisito.
@@ -35,7 +33,6 @@ En la siguiente tabla se muestra la lista de requerimientos funcionales del sist
 |RF-18|Animación|Una animación permite al usuario tener una idea general de la velocidad actual|
 
 
---
 <a name="2"></a>
 <H4>Requisitos No Funcionales</H4>
 En la siguiente tabla se muestra la lista de requerimientos no funcionales que condicionan el desarrollo del sistema SCC. Cada requisito contiene un identificador donde las tres primeras letras identifican que es un requisito funcional y un número que corresponde a la secuencia de los requisitos. La columna descripción define el requerimiento.
