@@ -24,7 +24,8 @@
 <a name="1"></a>
 <H3 align=left>Propósito</H3>
 <p align: justify>Este documento describe las actividades de gestión de configuración de software que deben ser llevadas a cabo durante el proceso de desarrollo del proyecto. Aquí se definen tanto los artefactos que se pondrán bajo control de configuración como los procedimientos que deben ser seguidos por los integrantes del equipo de trabajo.</p>
---
+
+<hr>
 
 <a name="2"></a>
 <H3 align=left>Alcance</H3>
@@ -41,10 +42,11 @@ Ateniéndose a las condiciones fijadas, se propone:
 - Crear un historial verificable de los estados actuales y anteriores de los productos de trabajo.
 - La mejora continua de procesos de trabajo.</p>
 
---
+<hr>
 
 <a name="3"></a>
 <H3 align=left>Terminología</H3>
+
 - SCC	Simulador de cinta de correr.
 - CCB 	(Change Control Board) Comité de Control de Cambios.
 - CI/ARTEFACTO (Configuration Item) elemento bajo gestión de Configuración.
@@ -64,13 +66,13 @@ Ateniéndose a las condiciones fijadas, se propone:
 - SQAR   (SQA Responsable) Responsable de SQA.
 - EM (Engeniering Manager) Gerente de ingeniería.
 
---
+<hr>
 
 <a name="4"></a>
 <H3 align=left>Referencia</H3>
 [1] ANSI/IEEE Std 828-1990, IEEE Standard for Software Configuration Management Plans.
 
---
+<hr>
 
 <a name="5"></a>
 <H3 align=left>Herramientas</H3>
