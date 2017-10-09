@@ -2,8 +2,9 @@
 <H2 align=center>Esquema de directorio e identificación de archivos</H2>
 
 <H4 align=center>Aquí detallamos la estructura del sistema de ficheros de nuestro sistema, y la nomenclatura de los artefactos bajo control de versión.</H4>
---
-### Esquema de directorios
+<hr>
+
+<h3>Esquema de directorios</h3>
 <p align=justify>La estructura de carpetas definida para la aplicación <b>CintaMatrix 300</b> es la siguiente:</p>
 
 <p align="center">
@@ -17,8 +18,8 @@
 
 **Test**: Se contiene una estructura definida para la ejecución de pruebas automáticas.
 
---
-### Normas de etiquetado y nombramiento de archivos
+<hr>
+<h3>Normas de etiquetado y nombramiento de archivos</h3>
 La nomenclatura para los artefactos del proyecto, ya sean estos documentos, planes, modelos, etc., seguirá el siguiente patrón, con excepción de aquellos artefactos ya construidos o que no puedan ser renombrados:
         	
 > **SCC.DIS.T.NombreArtefacto-X.Y.Z**
