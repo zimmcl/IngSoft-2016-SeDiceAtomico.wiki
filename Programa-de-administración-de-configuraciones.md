@@ -105,7 +105,6 @@ En donde,
 - **Rama Release (Léase Líneas Base)**: este tipo de ramas se crean para declarar las versiones liberadas de código y que se bifurcan de la línea base correspondiente cuando el código presenta estabilidad. El nombre de la rama de salida será PROYE-<versión>, por ejemplo: la SCC-1.0.0, SCC-2.1.0, etc. En correspondencia con la rama, el etiquetado a la release lanzada se le agregara al final la fecha de publicación, quedando como sigue SCC-1.0.0_040416 y SCC-2.1.0_070416 respectivamente.
 Si se realizan cambios menores en el código, la liberación de la nueva versión se realizará sobre la línea base precedente, por ejemplo: Release SCC-2.1.0_070616 se liberó en la rama SCC-2.1.0, entonces una versión 2.1.1 qué es la continuación de 2.1.0 con correcciones menores está comprometido en la misma rama  SCC-2.1.0.
 
---
 
 ### Gestión de la fusión
 Antes de realizar una fusión desde la rama de desarrollo al master, se debe garantizar la integridad y estabilidad del código. Lo mismo debe de hacerse cuando ramificándose de una línea base a los fines de corregir un error, debe retornarse a ella con el error ya corregido.
