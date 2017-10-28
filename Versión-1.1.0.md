@@ -36,6 +36,8 @@ Por favor revise estas notas de la versión para conocer lo que ofrecemos, así 
  * Capacidad de encender, pausar, apagar la simulación.
  * Capacidad de edición de Skin. Cambiado a _CintaMatrix Skin_ en menú `MODELOS`.
 
+---
+
 <H4>Características eliminadas/sustituidas</H4>
 
  * Sustitución: Botones de acceso a `HeartModel`, `BeatModel`, `SccModel`, `3Vistas`, por opciones en menú `MODELOS`.
