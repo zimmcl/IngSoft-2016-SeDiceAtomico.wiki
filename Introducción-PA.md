@@ -12,22 +12,24 @@
 <a name="1"></a>
 <H3 align=left>Propósito</H3>
 <p align: justify>Este documento proporciona una visión general de arquitectura global del sistema, utilizando un número de diferentes puntos de vista de arquitectura para representar los diferentes aspectos del sistema. Se tiene la intención de captar y transmitir las decisiones arquitectónicas significativas que se hayan introducido en el sistema.</p>
---
+
+---
 
 <a name="2"></a>
 <H3 align=left>Alcance</H3>
 <p align: justify>Este Documento de Arquitectura de Software proporciona una visión general de la arquitectura del Sistema CintaMatrix 300. El Sistema CintaMatrix 300 está siendo desarrollado por el grupo SeDiceAtómico para apoyar y fomentar la actividad física "simulada" en interiores.</p>
 
---
+---
 
 <a name="3"></a>
 <H3 align=left>Terminología</H3>
 Por definir...
 
---
+---
 
 <a name="4"></a>
 <H3 align=left>Referencia</H3>
+
 [1]Course Billing Interface Specification, WC93332, 1985, Wylie College Press.
 
 [2]Course Catalog Database Specification, WC93422, 1985, Wylie College Press.
@@ -58,9 +60,11 @@ Por definir...
 
 [15]Supplementary Specification, WyIT400, V1.0, 1999, Wylie College, IT.
 
---
+---
+
 <a name="5"></a>
 <H3 align=left>Resumen</H3>
+
 Este documento consta de 4 secciones, que se describen a continuación:<sup>1</sup>
 *  Sección 1 es simplemente una introducción a la arquitectura de software del SCC.
 *  En la Sección 2 se ocupa de los objetivos y las limitaciones de la arquitectura del sistema.
@@ -68,4 +72,5 @@ Este documento consta de 4 secciones, que se describen a continuación:<sup>1</s
 *  Sección 4 de este documento habla de otras consideraciones del sistema, tales como el tamaño, el rendimiento del sistema y la calidad.
 
 ---
+
 1. Se corrigió la cantidad de secciones que presenta el documento.
