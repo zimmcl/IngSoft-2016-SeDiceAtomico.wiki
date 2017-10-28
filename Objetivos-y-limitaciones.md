@@ -1,5 +1,7 @@
 <H3 align=center>Objetivos y limitaciones</H3>
---
+
+---
+
 Algunos requerimientos y restricciones del sistema tienen una incidencia significativa en la arquitectura. Éstos son:
 
 1. El sistema debe permitir recuperar toda la información asociada a una persona. 
