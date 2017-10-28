@@ -3,13 +3,17 @@
 <H4>Objetivo de la Prueba</H4>
 Determinar la usabilidad del sistema.
 
---
+---
+
 <H4>Descripción de la Prueba</H4>
+
 Determinar cuán bien el usuario podrá usar y entender la aplicación. Identifica las áreas de diseño que hacen al sistema de difícil uso para el usuario.
 La prueba de usabilidad buscará detectar problemas relacionados con la conveniencia y practicidad del sistema desde el punto de vista del usuario.
 
---
+---
+
 <H4>Técnica y criterio de completitud</H4>
+
 Verificar que la aplicación no presenta los siguientes problemas de usabilidad típicos:
  * El sistema es demasiado complejo y difícil de usar.
  * Es difícil instalar y entender el sistema.
@@ -21,8 +25,10 @@ Verificar que la aplicación no presenta los siguientes problemas de usabilidad 
  * Todas las pruebas planeadas han sido ejecutadas.
  * Todos los defectos que se identificaron han sido tenidos en cuenta.
 
---
+---
+
 <H4>Pruebas</H4>
+
 ||<p align=center>Especificación de la prueba</p>|
 |:--|:--|
 |<i>Descripción</i>|Acceso y uso de la aplicación|   
