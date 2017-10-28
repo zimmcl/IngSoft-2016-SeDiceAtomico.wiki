@@ -3,12 +3,15 @@
 <H4>Objetivo de la Prueba</H4>
 Realizar la validación del sistema por parte del usuario.
 
---
+---
+
 <H4>Descripción de la Prueba</H4>
 Prueba de aceptación donde la validación involucra el uso del software en un ambiente real.
 
---
+---
+
 <H4>Técnica y criterio de completitud</H4>
+
  * Se selecciona un grupo de usuarios que ponen a trabajar el sistema en un ambiente real. Usan el sistema en sus actividades cotidianas, procesan transacciones y producen salidas normales del sistema.
  * El desarrollador no esta presente.
  * Los usuarios están advertidos de que están usando un sistema que puede fallar.
