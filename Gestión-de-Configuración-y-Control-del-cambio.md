@@ -6,18 +6,21 @@
 |[2. Alcance](#2)  |
 |[3. Comité de control de cambios](#3)|
 |[4. Proceso de solicitud de cambio](#4) |
+
 ---
 
 <a name="1"></a>
-###Propósito
+### Propósito
 <p align=justify>El CCB se encarga de analizar el impacto de los cambios desde un punto de vista estratégico y organizacional, más que desde el punto de vista técnico. Decide si el cambio en cuestión es económicamente rentable.</p>
 
---
+---
+
 <a name="2"></a>
 ### Alcance
 <p align=justify>La gestión del cambio es un proceso que ocurre después que la documentación y el código fuente del producto de referencia es aprobado. Los cambios incluyen variaciones en el enfoque de la documentación original debido a la simulación o resultados de pruebas o peticiones externas de cambios en las características o funcionalidades del producto.</p>
 
---
+---
+
 <a name="3"></a>
 ### Comité de Control de Cambios
 <p align=justify>El CCB es un comité que asegura que cada cambio se considera adecuado por todas las partes y está autorizado antes de su aplicación. El CCB es responsable de aprobar, supervisar y controlar las solicitudes de cambio, de establecer líneas de base de los elementos de configuración.
@@ -59,7 +62,8 @@ Analizar los riesgos a los cuales se expone el proyecto de acuerdo al nivel de r
 - Desarrollar un plan para estructurar los sistemas de documentación de la empresa.
 - Garantizar el acceso a la documentación necesario.
 
---
+---
+
 <a name="4"></a>
 ### Proceso de solicitud de Cambios
 <p align=justify>Cada vez que se realiza una solicitud de cambio mayor es necesario llenar un formulario que  quede registrado en el repositorio, toda la información necesaria debe ser diligenciada y entregada al responsable de recibir esta solicitud.</p>
@@ -83,7 +87,7 @@ El control de cambios se lleva a cabo de la siguiente manera:
 6. La QAG evalúa que la implementación se haya realizado conforme a lo establecido. Si se cumplieron las pautas, se cierra el Formulario de cambio. De lo contrario se realizan los ajustes notificados por la QAG.
 7. Se informo a los integrantes del proyecto sobre el alcance de los cambios realizados. 
 
---
+---
 
 ##### Consideraciones
 - El IC determinará si el CR se encuentra  duplicado, en cuyo caso se remitirá a la CR original.
@@ -91,7 +95,7 @@ El control de cambios se lleva a cabo de la siguiente manera:
 - La implementación de los cambios se realiza bajo supervisión del QAG y CCB.
 - La realización de cambios menores que no necesitan ser discutidos durante una reunión CCB, queda a criterio y bajo responsabilidad de líder del área.
 
---
+---
 
 ### Mapa del proceso de solicitud de cambio
 
