@@ -14,6 +14,7 @@ El sistema SCC será un producto diseñado para trabajar en entornos locales, lo
 
 <a name="2"></a>
 <H4>Funciones del producto</H4>
+
 El sistema SCC permitirá realizar las siguientes funciones:
  1. <b>Gestión de usuario</b>: El sistema podrá gestionar usuarios (agregar, modificar, eliminar, buscar).
  2. <b>Gestión de información de usuario</b>: El sistema podrá gestionar la información de cada usuario (distancia recorrida, tiempo de actividad, peso, calorías perdidas).
